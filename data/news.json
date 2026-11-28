@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-11-28",
+  "tag": "Trending",
+  "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+  "title": "Trending on Hugging Face: ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+  "summary": "Task: text-generation. 320 likes, 97896 downloads."
+ },
+ {
   "date": "2026-11-27",
   "tag": "Trending",
   "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
@@ -40,6 +47,20 @@
   "url": "https://huggingface.co/blog/training-swarms",
   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
   "summary": ""
+ },
+ {
+  "date": "2026-11-26",
+  "tag": "New repo",
+  "url": "https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough",
+  "title": "New repo: abhinavsaini1/grand-tour-codebase-walkthrough (209 stars)",
+  "summary": "Grand Tour: Interactive Codebase Architecture Walkthrough and Verification Quiz"
+ },
+ {
+  "date": "2026-11-26",
+  "tag": "New repo",
+  "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
+  "title": "New repo: thebodytheory01-commits/final-round-ai-desktop (207 stars)",
+  "summary": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions"
  },
  {
   "date": "2026-11-25",
@@ -124,6 +145,13 @@
   "url": "https://huggingface.co/apple/DepthPro2",
   "title": "Trending on Hugging Face: apple/DepthPro2",
   "summary": "Task: depth-estimation. 235 likes, 0 downloads."
+ },
+ {
+  "date": "2026-11-22",
+  "tag": "New repo",
+  "url": "https://github.com/yes999zc/home-mate",
+  "title": "New repo: yes999zc/home-mate (111 stars)",
+  "summary": "Self-hosted AI home companion core (Rust + Vue 3): adaptive full/--slim builds, streaming voice, multi-room mesh, direct Hermes Master Brain & LAN auto-discovery."
  },
  {
   "date": "2026-11-21",
@@ -2070,33 +2098,5 @@
   "url": "https://github.com/TannerMidd/pi-pocket",
   "title": "New repo: TannerMidd/pi-pocket (399 stars)",
   "summary": "A durable, multiplayer, mobile-first web app for Pi agents, built on Pi Durable"
- },
- {
-  "date": "2026-10-04",
-  "tag": "New repo",
-  "url": "https://github.com/chenxiachan/textfold",
-  "title": "New repo: chenxiachan/textfold (317 stars)",
-  "summary": "Fold papers, web pages, files, and AI replies into five levels of detail. Zoom from an overview to the original text."
- },
- {
-  "date": "2026-10-03",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/microsoft/thinkingbox",
-  "title": "The Agent Said It Was Done. The Database Disagreed.",
-  "summary": ""
- },
- {
-  "date": "2026-10-03",
-  "tag": "New repo",
-  "url": "https://github.com/jiwoochris/artex-global",
-  "title": "New repo: jiwoochris/artex-global (1474 stars)",
-  "summary": "ARTEX 한국어판 · AI 자율 침투 테스트 프레임워크(upstream: Autumn-27/ARTEX, AGPL-3.0)"
- },
- {
-  "date": "2026-10-02",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-  "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
-  "summary": ""
  }
 ]
