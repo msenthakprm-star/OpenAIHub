@@ -1,5 +1,69 @@
 [
  {
+  "name": "inference-optimisation-skill",
+  "url": "sybil-solutions/inference-optimisation-skill",
+  "license": "MIT",
+  "desc": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+  "usage": "git clone https://github.com/sybil-solutions/inference-optimisation-skill.git\n# see the README for setup",
+  "found": "2026-11-29"
+ },
+ {
+  "name": "OmniCAD-Skill",
+  "url": "Haruhi764/OmniCAD-Skill",
+  "license": "MIT",
+  "desc": "Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF",
+  "usage": "git clone https://github.com/Haruhi764/OmniCAD-Skill.git\n# see the README for setup",
+  "found": "2026-11-29"
+ },
+ {
+  "name": "BioSignal-Guided-LLM-Reinforcement-Learning",
+  "url": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+  "license": "MIT",
+  "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+  "usage": "git clone https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning.git\n# see the README for setup",
+  "found": "2026-11-29"
+ },
+ {
+  "name": "dsh-workbuddy",
+  "url": "LIUFelix2004/dsh-workbuddy",
+  "license": "MIT",
+  "desc": "Import WorkBuddy accounts into DeepSeek Harness as model providers: one route per account, full model list, per-account credit balance, and an automatic workaround for the gateway 11128 channel check.",
+  "usage": "git clone https://github.com/LIUFelix2004/dsh-workbuddy.git\n# see the README for setup",
+  "found": "2026-11-29"
+ },
+ {
+  "name": "omniroute-explorer",
+  "url": "titisseptian-SS/omniroute-explorer",
+  "license": "MIT",
+  "desc": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
+  "usage": "git clone https://github.com/titisseptian-SS/omniroute-explorer.git\n# see the README for setup",
+  "found": "2026-11-29"
+ },
+ {
+  "name": "ai-visual-prompt-cookbook",
+  "url": "SenpaiSpide664/ai-visual-prompt-cookbook",
+  "license": "MIT",
+  "desc": "AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
+  "usage": "git clone https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook.git\n# see the README for setup",
+  "found": "2026-11-29"
+ },
+ {
+  "name": "ai-tutor",
+  "url": "lynote-ai/ai-tutor",
+  "license": "MIT",
+  "desc": "Self-hosted AI tutor and learning assistant for self-study, e-learning, and exam prep. Turn study notes, PDFs, and lecture notes into a chapter learning path and a quiz. It only teaches a sentence it can quote. Bring your own...",
+  "usage": "git clone https://github.com/lynote-ai/ai-tutor.git\n# see the README for setup",
+  "found": "2026-11-29"
+ },
+ {
+  "name": "pxc",
+  "url": "phil-haderer/pxc",
+  "license": "Apache-2.0",
+  "desc": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows and Linux (tested on Linux Mint).",
+  "usage": "git clone https://github.com/phil-haderer/pxc.git\n# see the README for setup",
+  "found": "2026-11-29"
+ },
+ {
   "name": "Gemini-Config-Checker-",
   "url": "VortexHostFeel/Gemini-Config-Checker-",
   "license": "Apache-2.0",
@@ -254,69 +318,5 @@
   "desc": "TwinFix — AI agent that diagnoses, reproduces and fixes bugs in a disposable twin environment. 在一次性孪生环境中自动诊断、复现并修复故障的 AI Agent。",
   "usage": "git clone https://github.com/spacesky-cell/TwinFix.git\n# see the README for setup",
   "found": "2026-11-21"
- },
- {
-  "name": "blender-ai-mcp-addon",
-  "url": "bookwjitchieni1986/blender-ai-mcp-addon",
-  "license": "MIT",
-  "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-  "usage": "git clone https://github.com/bookwjitchieni1986/blender-ai-mcp-addon.git\n# see the README for setup",
-  "found": "2026-11-20"
- },
- {
-  "name": "ViralForge",
-  "url": "fendouai/ViralForge",
-  "license": "Apache-2.0",
-  "desc": "Agent-native viral video studio: one-click replicate viral short videos, deconstruct video hooks and scripts into a Viral DNA report, and ship 10 costed variants. Skill + MCP + CLI. Apache-2.0.",
-  "usage": "git clone https://github.com/fendouai/ViralForge.git\n# see the README for setup",
-  "found": "2026-11-20"
- },
- {
-  "name": "agent-crop",
-  "url": "oriliz/agent-crop",
-  "license": "MIT",
-  "desc": "给 AI 编程助手一根马鞭：本地记录时间去向，把复盘写回 agent 指令/技能/工具；改没改好，用数据说话。 | A whip for coding agents: local timing, red-line nudges, and an evidence-backed, auditable self-improvement loop. DSH / Claude Code / Codex.",
-  "usage": "git clone https://github.com/oriliz/agent-crop.git\n# see the README for setup",
-  "found": "2026-11-20"
- },
- {
-  "name": "agent-vscreen",
-  "url": "kilolonion/agent-vscreen",
-  "license": "MIT",
-  "desc": "A background virtual screen for any Android AI agent: it operates apps on an invisible display while you keep using your phone. CLI / MCP / HTTP, Shizuku, no root. 给任何手机 agent 用的后台副屏。",
-  "usage": "git clone https://github.com/kilolonion/agent-vscreen.git\n# see the README for setup",
-  "found": "2026-11-19"
- },
- {
-  "name": "agy-fast-io",
-  "url": "oil-oil/agy-fast-io",
-  "license": "MIT",
-  "desc": "让 Antigravity 少走回合、少等审查的本地规则插件（非官方）",
-  "usage": "git clone https://github.com/oil-oil/agy-fast-io.git\n# see the README for setup",
-  "found": "2026-11-19"
- },
- {
-  "name": "Gemini-Config-Checker-",
-  "url": "Visionbeyondtrack/Gemini-Config-Checker-",
-  "license": "Apache-2.0",
-  "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
-  "usage": "git clone https://github.com/Visionbeyondtrack/Gemini-Config-Checker-.git\n# see the README for setup",
-  "found": "2026-11-18"
- },
- {
-  "name": "Gemini-Config-Checker-",
-  "url": "WyrmClimberManacle/Gemini-Config-Checker-",
-  "license": "Apache-2.0",
-  "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
-  "usage": "git clone https://github.com/WyrmClimberManacle/Gemini-Config-Checker-.git\n# see the README for setup",
-  "found": "2026-11-18"
- },
- {
-  "name": "legwork-osint-ai-investigator",
-  "url": "StormBrawlerSack/legwork-osint-ai-investigator",
-  "license": "MIT",
-  "desc": "AI OSINT investigator for Windows: ask a question in plain words and get an answer built from public sources, with a source on every sentence.",
-  "usage": "git clone https://github.com/StormBrawlerSack/legwork-osint-ai-investigator.git\n# see the README for setup",
-  "found": "2026-11-18"
  }
 ]

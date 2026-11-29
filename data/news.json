@@ -63,6 +63,20 @@
   "summary": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions"
  },
  {
+  "date": "2026-11-26",
+  "tag": "New repo",
+  "url": "https://github.com/titisseptian-SS/omniroute-explorer",
+  "title": "New repo: titisseptian-SS/omniroute-explorer (212 stars)",
+  "summary": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool"
+ },
+ {
+  "date": "2026-11-26",
+  "tag": "New repo",
+  "url": "https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook",
+  "title": "New repo: SenpaiSpide664/ai-visual-prompt-cookbook (208 stars)",
+  "summary": "AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation"
+ },
+ {
   "date": "2026-11-25",
   "tag": "Trending",
   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
@@ -110,6 +124,13 @@
   "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
   "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
   "summary": ""
+ },
+ {
+  "date": "2026-11-24",
+  "tag": "New repo",
+  "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+  "title": "New repo: brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning (279 stars)",
+  "summary": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation."
  },
  {
   "date": "2026-11-23",
@@ -217,6 +238,13 @@
   "summary": "A training engine for your local model, using your idle compute"
  },
  {
+  "date": "2026-11-20",
+  "tag": "New repo",
+  "url": "https://github.com/LIUFelix2004/dsh-workbuddy",
+  "title": "New repo: LIUFelix2004/dsh-workbuddy (245 stars)",
+  "summary": "Import WorkBuddy accounts into DeepSeek Harness as model providers: one route per account, full model list, per-account credit balance, and an automatic workaround for the gateway 11128 channel check."
+ },
+ {
   "date": "2026-11-19",
   "tag": "Trending",
   "url": "https://huggingface.co/tencent/Hy4-flash",
@@ -250,6 +278,13 @@
   "url": "https://github.com/replit/amuse",
   "title": "New repo: replit/amuse (171 stars)",
   "summary": "Self-hosted personal AI agent: research, a live browser, reminders and small apps, with approvals before actions. Runs on your own computer with an OpenAI key."
+ },
+ {
+  "date": "2026-11-19",
+  "tag": "New repo",
+  "url": "https://github.com/Haruhi764/OmniCAD-Skill",
+  "title": "New repo: Haruhi764/OmniCAD-Skill (291 stars)",
+  "summary": "Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF"
  },
  {
   "date": "2026-11-18",
@@ -336,6 +371,13 @@
   "summary": "面向中国专利撰写的专业编辑器，支持发明、实用新型五书编辑和外观设计专利材料整理，提供专利库管理、二维 CAD、文档检查、AI 辅助及 Word/PDF 导出。GPL-3.0 开源。"
  },
  {
+  "date": "2026-11-17",
+  "tag": "New repo",
+  "url": "https://github.com/phil-haderer/pxc",
+  "title": "New repo: phil-haderer/pxc (157 stars)",
+  "summary": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows and Linux (tested on Linux Mint)."
+ },
+ {
   "date": "2026-11-16",
   "tag": "Trending",
   "url": "https://huggingface.co/higurashi-ai/Haru-4B",
@@ -390,6 +432,13 @@
   "url": "https://github.com/KaelLee335/enterprise-support-agent-v2",
   "title": "New repo: KaelLee335/enterprise-support-agent-v2 (142 stars)",
   "summary": "面向电商售后场景的 Python Agent 全栈演示：FastAPI、SQLite、LangChain/LangGraph、Chroma RAG、Vue 与 Langfuse。涵盖租户权限、人工审批、MockShop/物流集成与评估。"
+ },
+ {
+  "date": "2026-11-16",
+  "tag": "New repo",
+  "url": "https://github.com/lynote-ai/ai-tutor",
+  "title": "New repo: lynote-ai/ai-tutor (205 stars)",
+  "summary": "Self-hosted AI tutor and learning assistant for self-study, e-learning, and exam prep. Turn study notes, PDFs, and lecture notes into a chapter learning path and a quiz. It only teaches a sentence it can quote. Bring your own..."
  },
  {
   "date": "2026-11-15",
@@ -2049,54 +2098,5 @@
   "url": "https://huggingface.co/blog/tiiuae/falcon-asr",
   "title": "Introducing Falcon ASR",
   "summary": ""
- },
- {
-  "date": "2026-10-07",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/nvidia/nemotron-ioi-and-imo-2026",
-  "title": "One Model Family, Two Gold-Level Results: Fine-Tuning Nemotron for IOI and IMO",
-  "summary": ""
- },
- {
-  "date": "2026-10-07",
-  "tag": "New repo",
-  "url": "https://github.com/xcisxc29/dsh-wechat",
-  "title": "New repo: xcisxc29/dsh-wechat (201 stars)",
-  "summary": "WeChat channel for DeepSeek Harness"
- },
- {
-  "date": "2026-10-06",
-  "tag": "New repo",
-  "url": "https://github.com/LosaLosSantos/aurelio-finance",
-  "title": "New repo: LosaLosSantos/aurelio-finance (3380 stars)",
-  "summary": "Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash and debts on your own computer."
- },
- {
-  "date": "2026-10-06",
-  "tag": "New repo",
-  "url": "https://github.com/mw00/project-maya",
-  "title": "New repo: mw00/project-maya (798 stars)",
-  "summary": "Project Maya - run GLM-5.3-Flash (321B MoE) privately on your own GPU(s), from one card to 16, NVIDIA or AMD, Linux or Windows. Engine, server, dashboard, OpenAI- and Anthropic-compatible API, quant tools."
- },
- {
-  "date": "2026-10-06",
-  "tag": "New repo",
-  "url": "https://github.com/iamlukethedev/Herald-OS",
-  "title": "New repo: iamlukethedev/Herald-OS (489 stars)",
-  "summary": "An agent-native operating system, with Hermes Agent as the interface. Independent project, not affiliated with Nous Research."
- },
- {
-  "date": "2026-10-05",
-  "tag": "New repo",
-  "url": "https://github.com/Fazmin/AILearningGuide",
-  "title": "New repo: Fazmin/AILearningGuide (176 stars)",
-  "summary": "Interactive desktop app with 51 labs covering ML fundamentals, transformers, RAG, agents, fine-tuning and quantization and more."
- },
- {
-  "date": "2026-10-04",
-  "tag": "New repo",
-  "url": "https://github.com/TannerMidd/pi-pocket",
-  "title": "New repo: TannerMidd/pi-pocket (399 stars)",
-  "summary": "A durable, multiplayer, mobile-first web app for Pi agents, built on Pi Durable"
  }
 ]
