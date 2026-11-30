@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-11-30",
+  "tag": "Trending",
+  "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+  "title": "Trending on Hugging Face: kandinskylab/Kandinsky-ImageSR-2.0",
+  "summary": "Task: image-to-image. 483 likes, 2958 downloads."
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/allenai/olmicro",
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "summary": ""
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "summary": ""
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/nvidia/autofa",
+  "title": "AutoFA: Towards Targeted AI Improvement",
+  "summary": ""
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "title": "Edge AI in wonderland",
+  "summary": ""
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "New repo",
+  "url": "https://github.com/closure5573/facefusion-fp8",
+  "title": "New repo: closure5573/facefusion-fp8 (381 stars)",
+  "summary": "FaceFusion, FaceFusion Windows x64 Portable, FaceFusion Local AI WebUI FP8 CUDA Download, Facefusion Fp8"
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "New repo",
+  "url": "https://github.com/lrahimi24/applio-fp8",
+  "title": "New repo: lrahimi24/applio-fp8 (366 stars)",
+  "summary": "Applio, Applio Windows x64 Portable, Applio Local AI WebUI FP8 CUDA Download, Applio Fp8"
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "New repo",
+  "url": "https://github.com/seleniumartifact/t2i-fp8",
+  "title": "New repo: seleniumartifact/t2i-fp8 (314 stars)",
+  "summary": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8"
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "New repo",
+  "url": "https://github.com/protobufrafters13/fooocus-fp8",
+  "title": "New repo: protobufrafters13/fooocus-fp8 (287 stars)",
+  "summary": "Fooocus, Fooocus Windows x64 Portable, Fooocus Local AI WebUI FP8 CUDA Download, Fooocus Fp8"
+ },
+ {
   "date": "2026-11-28",
   "tag": "Trending",
   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
@@ -119,6 +182,13 @@
   "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
  },
  {
+  "date": "2026-11-25",
+  "tag": "New repo",
+  "url": "https://github.com/lifan-builds/poe2brain",
+  "title": "New repo: lifan-builds/poe2brain (141 stars)",
+  "summary": "Agent-native Path of Exile 2 (0.5.5) intelligence engine & live web workbench: headless LuaJIT PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV & 2AM filters (45 CLI+MCP tools, GPL-3.0)"
+ },
+ {
   "date": "2026-11-24",
   "tag": "Blog",
   "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
@@ -173,6 +243,13 @@
   "url": "https://github.com/yes999zc/home-mate",
   "title": "New repo: yes999zc/home-mate (111 stars)",
   "summary": "Self-hosted AI home companion core (Rust + Vue 3): adaptive full/--slim builds, streaming voice, multi-room mesh, direct Hermes Master Brain & LAN auto-discovery."
+ },
+ {
+  "date": "2026-11-22",
+  "tag": "New repo",
+  "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
+  "title": "New repo: wzc520pyfm/open-intelligent-ui (120 stars)",
+  "summary": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md."
  },
  {
   "date": "2026-11-21",
@@ -2021,82 +2098,5 @@
   "url": "https://github.com/janetom645-coder/mcd-buddy",
   "title": "New repo: janetom645-coder/mcd-buddy (115 stars)",
   "summary": "麦门四重奏 McQuartet · 一个 Skill 装四个玩法：修行录 / 团餐指挥官 / 隐藏菜单实验室 / 每日运势签。基于麦当劳中国官方 MCP，187 个测试全绿，离线演示可一键复现。"
- },
- {
-  "date": "2026-10-09",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/allenai/impactful-scheduling",
-  "title": "Impactful scheduling for GPU clusters",
-  "summary": ""
- },
- {
-  "date": "2026-10-09",
-  "tag": "New repo",
-  "url": "https://github.com/BlenderGPT3D/blender-ai-addon",
-  "title": "New repo: BlenderGPT3D/blender-ai-addon (211 stars)",
-  "summary": "Blender add-on: create and edit 3D models by chatting with AI - send text or an image, get working bpy code"
- },
- {
-  "date": "2026-10-09",
-  "tag": "New repo",
-  "url": "https://github.com/hitkeeen/blender-ai-addon",
-  "title": "New repo: hitkeeen/blender-ai-addon (215 stars)",
-  "summary": "Blender add-on: create and edit 3D models by chatting with AI - send text or an image, get working bpy code"
- },
- {
-  "date": "2026-10-09",
-  "tag": "New repo",
-  "url": "https://github.com/hujjun/mcd-saver-strategist",
-  "title": "New repo: hujjun/mcd-saver-strategist (462 stars)",
-  "summary": "麦当劳省钱点餐助手（麦门精算师）｜麦当劳优惠券组合优化 Skill：拉取麦当劳菜单与全部可用优惠券，算出最省的点餐组合，巨无霸套餐 ¥47 → ¥21.9（省 53%）。McDonalds MCP（麦当劳 MCP）coupon optimizer · McDonalds China MCP Server · Agent Skill for WorkBuddy · 麦当劳程序员创意开发大赛参赛作品"
- },
- {
-  "date": "2026-10-09",
-  "tag": "New repo",
-  "url": "https://github.com/liyupi/ai-promo-video-maker",
-  "title": "New repo: liyupi/ai-promo-video-maker (300 stars)",
-  "summary": "一句话让 AI 帮你做产品宣传片！把产品名或网址告诉 Cursor、Claude Code、Codex 等 AI 编程工具，它会自己调研产品、画出多种风格样图让你挑选、截取 4K 真实页面、按音乐节拍卡点剪辑、生成 AI 旁白并逐句转写校验、自动审图，最后交付一支 4K 商业宣传视频和可在线播放的网页版。App、网站、SaaS、开源项目、课程、AI 模型都能做，你只需确认需求、试听配乐。不用学剪辑软件，也不用花钱找外包。基于 Remotion +..."
- },
- {
-  "date": "2026-10-09",
-  "tag": "New repo",
-  "url": "https://github.com/bdg9412/artex-ko-plus",
-  "title": "New repo: bdg9412/artex-ko-plus (191 stars)",
-  "summary": "ARTEX 한국어판 ·AI 기반 침해사고 대응 기능 추가 (upstream: Autumn-27/ARTEX, AGPL-3.0)"
- },
- {
-  "date": "2026-10-09",
-  "tag": "New repo",
-  "url": "https://github.com/zhuxian518/mcd-1024-skill",
-  "title": "New repo: zhuxian518/mcd-1024-skill (177 stars)",
-  "summary": "McDonald's China MCP innovation skill - entry for MCD Developer Innovation Challenge 2026 (1024 Programmers' Day)"
- },
- {
-  "date": "2026-10-08",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/building-with-ml-intern",
-  "title": "The model that didn't exist, so you made it yourself",
-  "summary": ""
- },
- {
-  "date": "2026-10-08",
-  "tag": "New repo",
-  "url": "https://github.com/trhhubsd/ARTEX",
-  "title": "New repo: trhhubsd/ARTEX (1204 stars)",
-  "summary": "ARTEX，AI 自主渗透测试系统。百度 agent+ 攻防挑战赛冠军项目。"
- },
- {
-  "date": "2026-10-08",
-  "tag": "New repo",
-  "url": "https://github.com/thesysdev/open-intelligent-ui",
-  "title": "New repo: thesysdev/open-intelligent-ui (529 stars)",
-  "summary": "An open-source take on ChatGPT's Intelligent UI: answers stream as interactive UI (maps, photos, charts, drawings and working tools). Built with OpenUI."
- },
- {
-  "date": "2026-10-07",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/tiiuae/falcon-asr",
-  "title": "Introducing Falcon ASR",
-  "summary": ""
  }
 ]
