@@ -1,5 +1,47 @@
 [
  {
+  "date": "2026-12-02",
+  "tag": "Trending",
+  "url": "https://huggingface.co/baidu/Unlimited-SVG",
+  "title": "Trending on Hugging Face: baidu/Unlimited-SVG",
+  "summary": "Task: image-text-to-text. 828 likes, 206 downloads."
+ },
+ {
+  "date": "2026-12-02",
+  "tag": "Trending",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo",
+  "title": "Trending on Hugging Face: Amazon-FMR/Ergo",
+  "summary": "Task: text-generation. 734 likes, 41 downloads."
+ },
+ {
+  "date": "2026-12-02",
+  "tag": "Trending",
+  "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+  "title": "Trending on Hugging Face: ibm-granite/granite-docling-v2-2b",
+  "summary": "Task: image-text-to-text. 287 likes, 602 downloads."
+ },
+ {
+  "date": "2026-12-02",
+  "tag": "Trending",
+  "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+  "title": "Trending on Hugging Face: mistralai/Mistral-Multimodal-Embed-1B",
+  "summary": "Task: feature-extraction. 252 likes, 932 downloads."
+ },
+ {
+  "date": "2026-12-01",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+  "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-01",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "summary": ""
+ },
+ {
   "date": "2026-11-30",
   "tag": "Trending",
   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
@@ -61,6 +103,27 @@
   "url": "https://github.com/protobufrafters13/fooocus-fp8",
   "title": "New repo: protobufrafters13/fooocus-fp8 (287 stars)",
   "summary": "Fooocus, Fooocus Windows x64 Portable, Fooocus Local AI WebUI FP8 CUDA Download, Fooocus Fp8"
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "title": "State of Open Source on Hugging Face: Fall 2026",
+  "summary": ""
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "New repo",
+  "url": "https://github.com/mays69426/oobabooga-webui",
+  "title": "New repo: mays69426/oobabooga-webui (497 stars)",
+  "summary": "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga"
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "New repo",
+  "url": "https://github.com/samlheath/ldsr-portable-x64",
+  "title": "New repo: samlheath/ldsr-portable-x64 (281 stars)",
+  "summary": "Ldsr Portable, Ldsr Portable Windows, Ldsr Portable, LDSR"
  },
  {
   "date": "2026-11-28",
@@ -187,6 +250,20 @@
   "url": "https://github.com/lifan-builds/poe2brain",
   "title": "New repo: lifan-builds/poe2brain (141 stars)",
   "summary": "Agent-native Path of Exile 2 (0.5.5) intelligence engine & live web workbench: headless LuaJIT PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV & 2AM filters (45 CLI+MCP tools, GPL-3.0)"
+ },
+ {
+  "date": "2026-11-25",
+  "tag": "New repo",
+  "url": "https://github.com/IgorAherne/Spellcast3d",
+  "title": "New repo: IgorAherne/Spellcast3d (242 stars)",
+  "summary": "Generate high-quality 3D assets. Fast \"image->3d->retopo->texture\" pipeline. For game devs with 8GB+ vram"
+ },
+ {
+  "date": "2026-11-25",
+  "tag": "New repo",
+  "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+  "title": "New repo: andrewngcanton-gif/MCP-SuperAssistant-G (138 stars)",
+  "summary": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support."
  },
  {
   "date": "2026-11-24",
@@ -320,6 +397,13 @@
   "url": "https://github.com/LIUFelix2004/dsh-workbuddy",
   "title": "New repo: LIUFelix2004/dsh-workbuddy (245 stars)",
   "summary": "Import WorkBuddy accounts into DeepSeek Harness as model providers: one route per account, full model list, per-account credit balance, and an automatic workaround for the gateway 11128 channel check."
+ },
+ {
+  "date": "2026-11-20",
+  "tag": "New repo",
+  "url": "https://github.com/TalyxTerminal/TalyxTerminal",
+  "title": "New repo: TalyxTerminal/TalyxTerminal (133 stars)",
+  "summary": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU"
  },
  {
   "date": "2026-11-19",
@@ -2014,89 +2098,5 @@
   "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit",
   "title": "New repo: heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit (269 stars)",
   "summary": "AI 跨境电商运营智能体工具箱 · 把运营 SOP 拆成 7 个可复用的 AI Agent 工作流，含 Prompt、模板与真实案例"
- },
- {
-  "date": "2026-10-12",
-  "tag": "New repo",
-  "url": "https://github.com/deeplethe/solid-glass",
-  "title": "New repo: deeplethe/solid-glass (580 stars)",
-  "summary": "A design system for AI applications. Material, physical, tactile, technical."
- },
- {
-  "date": "2026-10-12",
-  "tag": "New repo",
-  "url": "https://github.com/alibaba/qz-browser-agent",
-  "title": "New repo: alibaba/qz-browser-agent (119 stars)",
-  "summary": "Local-first AI agent for Chrome: browser automation, web research, and data extraction with your own model."
- },
- {
-  "date": "2026-10-12",
-  "tag": "New repo",
-  "url": "https://github.com/raullenchai/esp32-thinks",
-  "title": "New repo: raullenchai/esp32-thinks (253 stars)",
-  "summary": "A multi-model Muse: personal AI voice assistant on ESP32 - wake word or knob, any OpenAI-compatible brain (STT/chat/TTS mix-and-match), streaming replies, out of the box. Built on muse-gadget-sdk."
- },
- {
-  "date": "2026-10-12",
-  "tag": "New repo",
-  "url": "https://github.com/polaris-smart/mcd-agent-gourmet",
-  "title": "New repo: polaris-smart/mcd-agent-gourmet (137 stars)",
-  "summary": "把菜单价换成官方当次核价：一句话说清预算和口味，给你一个答案 + 可复制的点单卡，并算清比另一种点法省多少钱（示例：单品直选 ¥48.50 vs 三件套 ¥36.50，省 ¥12.00/24.7%）。只读 MCP、零依赖 Python、免 Token 网页体验。"
- },
- {
-  "date": "2026-10-11",
-  "tag": "New repo",
-  "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
-  "title": "New repo: onehumanbeing/esp32-iphone-agent (1920 stars)",
-  "summary": "Let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak."
- },
- {
-  "date": "2026-10-11",
-  "tag": "New repo",
-  "url": "https://github.com/SouravBeraAkaSpeed/xiryn",
-  "title": "New repo: SouravBeraAkaSpeed/xiryn (308 stars)",
-  "summary": "Xiryn — the open-source personal agent. Does everything Muse, Grok Bot and Dots do, on your own computer: each agent gets its own Linux desktop in Docker, any model with your keys, an encrypted vault, and control from Telegram."
- },
- {
-  "date": "2026-10-10",
-  "tag": "New repo",
-  "url": "https://github.com/rociiu/talorys",
-  "title": "New repo: rociiu/talorys (979 stars)",
-  "summary": "Your personal AI agent in your own Cloudflare account. Chat, memory, tasks, notes and scheduled reminders, deployed with one command: npx create-talorys@latest. Free-tier friendly, single-user, no telemetry."
- },
- {
-  "date": "2026-10-10",
-  "tag": "New repo",
-  "url": "https://github.com/Ayzzz123/mcd-coupon-strategist",
-  "title": "New repo: Ayzzz123/mcd-coupon-strategist (368 stars)",
-  "summary": "麦麦省钱助手 —— 基于麦当劳 MCP 的点餐成本优化 Skill。算出当前门店最省钱的点餐方案，并主动提示凑单陷阱。"
- },
- {
-  "date": "2026-10-10",
-  "tag": "New repo",
-  "url": "https://github.com/NousResearch/hermes-official-plugins",
-  "title": "New repo: NousResearch/hermes-official-plugins (298 stars)",
-  "summary": "☤ The official plugins for Hermes Agent, built and maintained by Nous Research: Home Assistant, Spotify, Claude Subscription DirectSDK and more, one install away from the Hermes plugin catalog."
- },
- {
-  "date": "2026-10-10",
-  "tag": "New repo",
-  "url": "https://github.com/sitor-ai/frametell",
-  "title": "New repo: sitor-ai/frametell (219 stars)",
-  "summary": "Frametell: turn your ideas and material into vivid explainer videos with an AI director agent. Local-first, any model."
- },
- {
-  "date": "2026-10-10",
-  "tag": "New repo",
-  "url": "https://github.com/HRuiCcc/RuiC-oc-ferry",
-  "title": "New repo: HRuiCcc/RuiC-oc-ferry (319 stars)",
-  "summary": "把 OpenCode 的免费模型摆渡给 WorkBuddy —— 隔离运行时、并发检测、判定缓存、一键导入、本机 OpenAI 兼容转发口"
- },
- {
-  "date": "2026-10-10",
-  "tag": "New repo",
-  "url": "https://github.com/janetom645-coder/mcd-buddy",
-  "title": "New repo: janetom645-coder/mcd-buddy (115 stars)",
-  "summary": "麦门四重奏 McQuartet · 一个 Skill 装四个玩法：修行录 / 团餐指挥官 / 隐藏菜单实验室 / 每日运势签。基于麦当劳中国官方 MCP，187 个测试全绿，离线演示可一键复现。"
  }
 ]
