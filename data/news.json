@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-03",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "summary": ""
+ },
+ {
   "date": "2026-12-02",
   "tag": "Trending",
   "url": "https://huggingface.co/baidu/Unlimited-SVG",
@@ -26,6 +33,34 @@
   "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
   "title": "Trending on Hugging Face: mistralai/Mistral-Multimodal-Embed-1B",
   "summary": "Task: feature-extraction. 252 likes, 932 downloads."
+ },
+ {
+  "date": "2026-12-02",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-02",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-02",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/voice-code-bench",
+  "title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-02",
+  "tag": "New repo",
+  "url": "https://github.com/PrivateInverter/ComfyUI",
+  "title": "New repo: PrivateInverter/ComfyUI (215 stars)",
+  "summary": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible."
  },
  {
   "date": "2026-12-01",
@@ -126,11 +161,32 @@
   "summary": "Ldsr Portable, Ldsr Portable Windows, Ldsr Portable, LDSR"
  },
  {
+  "date": "2026-11-30",
+  "tag": "New repo",
+  "url": "https://github.com/xuliang2024/wechat-notify-agent",
+  "title": "New repo: xuliang2024/wechat-notify-agent (258 stars)",
+  "summary": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway"
+ },
+ {
   "date": "2026-11-28",
   "tag": "Trending",
   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
   "title": "Trending on Hugging Face: ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
   "summary": "Task: text-generation. 320 likes, 97896 downloads."
+ },
+ {
+  "date": "2026-11-28",
+  "tag": "New repo",
+  "url": "https://github.com/Oathbreaker-AI/oathburn",
+  "title": "New repo: Oathbreaker-AI/oathburn (176 stars)",
+  "summary": "Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker."
+ },
+ {
+  "date": "2026-11-28",
+  "tag": "New repo",
+  "url": "https://github.com/shifulegend/claude-ready",
+  "title": "New repo: shifulegend/claude-ready (144 stars)",
+  "summary": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks."
  },
  {
   "date": "2026-11-27",
@@ -301,6 +357,20 @@
   "summary": ""
  },
  {
+  "date": "2026-11-23",
+  "tag": "New repo",
+  "url": "https://github.com/enwove/flyx",
+  "title": "New repo: enwove/flyx (233 stars)",
+  "summary": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard."
+ },
+ {
+  "date": "2026-11-23",
+  "tag": "New repo",
+  "url": "https://github.com/duzhenxun/pop-agent",
+  "title": "New repo: duzhenxun/pop-agent (164 stars)",
+  "summary": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no..."
+ },
+ {
   "date": "2026-11-22",
   "tag": "Trending",
   "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
@@ -404,6 +474,13 @@
   "url": "https://github.com/TalyxTerminal/TalyxTerminal",
   "title": "New repo: TalyxTerminal/TalyxTerminal (133 stars)",
   "summary": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU"
+ },
+ {
+  "date": "2026-11-20",
+  "tag": "New repo",
+  "url": "https://github.com/w1ccc/sap-data-mcp",
+  "title": "New repo: w1ccc/sap-data-mcp (203 stars)",
+  "summary": "Read-only MCP servers that let AI assistants query SAP S/4HANA through RFC/BAPI, private-cloud OData and public-cloud released APIs. Every call audited; credentials stay local."
  },
  {
   "date": "2026-11-19",
@@ -2021,82 +2098,5 @@
   "url": "https://huggingface.co/autotrust/JEV-35B",
   "title": "Trending on Hugging Face: autotrust/JEV-35B",
   "summary": "Task: text-classification. 712 likes, 27970 downloads."
- },
- {
-  "date": "2026-10-14",
-  "tag": "Trending",
-  "url": "https://huggingface.co/Lightricks/LTX-2.5",
-  "title": "Trending on Hugging Face: Lightricks/LTX-2.5",
-  "summary": "Task: image-to-video. 7711 likes, 1823507 downloads."
- },
- {
-  "date": "2026-10-14",
-  "tag": "Trending",
-  "url": "https://huggingface.co/ConwayResearch/Underdog-Saluki-27B-1.0",
-  "title": "Trending on Hugging Face: ConwayResearch/Underdog-Saluki-27B-1.0",
-  "summary": "Task: text-generation. 441 likes, 311969 downloads."
- },
- {
-  "date": "2026-10-14",
-  "tag": "Trending",
-  "url": "https://huggingface.co/AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
-  "title": "Trending on Hugging Face: AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
-  "summary": "Task: text-to-image. 433 likes, 258320 downloads."
- },
- {
-  "date": "2026-10-14",
-  "tag": "Trending",
-  "url": "https://huggingface.co/LiquidAI/d1-3B",
-  "title": "Trending on Hugging Face: LiquidAI/d1-3B",
-  "summary": "Task: image-text-to-text. 387 likes, 14854 downloads."
- },
- {
-  "date": "2026-10-14",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/allenai/hiro-acev2",
-  "title": "HiRO-ACEv2: Simulating extreme weather at 3 km resolution for a fraction of the cost",
-  "summary": ""
- },
- {
-  "date": "2026-10-14",
-  "tag": "New repo",
-  "url": "https://github.com/Entelligence-AI/agentplay",
-  "title": "New repo: Entelligence-AI/agentplay (301 stars)",
-  "summary": "Replay your coding agent sessions as a map and a timeline"
- },
- {
-  "date": "2026-10-14",
-  "tag": "New repo",
-  "url": "https://github.com/FrigadeHQ/hob",
-  "title": "New repo: FrigadeHQ/hob (205 stars)",
-  "summary": "An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and works offline."
- },
- {
-  "date": "2026-10-14",
-  "tag": "New repo",
-  "url": "https://github.com/beckettharriman/openfill",
-  "title": "New repo: beckettharriman/openfill (131 stars)",
-  "summary": "Generative Fill, Remove object, Generative Expand and Text to Image for PhotoCraft and GIMP 3. Free, local, on your own GPU through ComfyUI."
- },
- {
-  "date": "2026-10-13",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
-  "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
-  "summary": ""
- },
- {
-  "date": "2026-10-13",
-  "tag": "New repo",
-  "url": "https://github.com/outcrawlai/scout",
-  "title": "New repo: outcrawlai/scout (316 stars)",
-  "summary": "Scout: the open-source browser agent, by Outcrawl. Mirrored automatically from Outcrawl's own repository."
- },
- {
-  "date": "2026-10-13",
-  "tag": "New repo",
-  "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit",
-  "title": "New repo: heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit (269 stars)",
-  "summary": "AI 跨境电商运营智能体工具箱 · 把运营 SOP 拆成 7 个可复用的 AI Agent 工作流，含 Prompt、模板与真实案例"
  }
 ]
