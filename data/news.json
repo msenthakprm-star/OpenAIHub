@@ -1,10 +1,59 @@
 [
  {
+  "date": "2026-12-04",
+  "tag": "Trending",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "title": "Trending on Hugging Face: Qwen/Qwen4-35B-A3B",
+  "summary": "Task: image-text-to-text. 3332 likes, 12 downloads."
+ },
+ {
+  "date": "2026-12-04",
+  "tag": "Trending",
+  "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+  "title": "Trending on Hugging Face: unsloth/Qwen4-35B-A3B-GGUF",
+  "summary": "Task: image-text-to-text. 1032 likes, 0 downloads."
+ },
+ {
+  "date": "2026-12-04",
+  "tag": "Trending",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "title": "Trending on Hugging Face: Lightricks/LTX-2.5",
+  "summary": "Task: image-to-video. 14006 likes, 3030400 downloads."
+ },
+ {
+  "date": "2026-12-04",
+  "tag": "Trending",
+  "url": "https://huggingface.co/google/cellgemma-e4b",
+  "title": "Trending on Hugging Face: google/cellgemma-e4b",
+  "summary": "Task: text-generation. 460 likes, 6108 downloads."
+ },
+ {
+  "date": "2026-12-04",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/qwen4",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "summary": ""
+ },
+ {
   "date": "2026-12-03",
   "tag": "Blog",
   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
   "summary": ""
+ },
+ {
+  "date": "2026-12-03",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/allenai/molmo3",
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-03",
+  "tag": "New repo",
+  "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+  "title": "New repo: sarvarbekabdupattoyev/dictator-win (670 stars)",
+  "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules."
  },
  {
   "date": "2026-12-02",
@@ -75,6 +124,20 @@
   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
   "summary": ""
+ },
+ {
+  "date": "2026-12-01",
+  "tag": "New repo",
+  "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+  "title": "New repo: l0K1ngg/how-to-train-your-gpt-zh (360 stars)",
+  "summary": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释"
+ },
+ {
+  "date": "2026-12-01",
+  "tag": "New repo",
+  "url": "https://github.com/QuantGeekDev/awesome-ai-archviz",
+  "title": "New repo: QuantGeekDev/awesome-ai-archviz (140 stars)",
+  "summary": "A curated list of open-source and source-available AI tools for architectural visualization: photo → plan → 3D → render → walkthrough."
  },
  {
   "date": "2026-11-30",
@@ -166,6 +229,13 @@
   "url": "https://github.com/xuliang2024/wechat-notify-agent",
   "title": "New repo: xuliang2024/wechat-notify-agent (258 stars)",
   "summary": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway"
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "New repo",
+  "url": "https://github.com/Donglai-Wang/scholar-board",
+  "title": "New repo: Donglai-Wang/scholar-board (218 stars)",
+  "summary": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)"
  },
  {
   "date": "2026-11-28",
@@ -369,6 +439,13 @@
   "url": "https://github.com/duzhenxun/pop-agent",
   "title": "New repo: duzhenxun/pop-agent (164 stars)",
   "summary": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no..."
+ },
+ {
+  "date": "2026-11-23",
+  "tag": "New repo",
+  "url": "https://github.com/AetherLabsAI/GameAnything",
+  "title": "New repo: AetherLabsAI/GameAnything (115 stars)",
+  "summary": "Turn anything your like (photos, videos, novels, films, memories) into worlds you can play in games you love. Coding agents (Claude Code, Codex, Gemini CLI, OpenCode…) build, playtest and refine the mod while you just chat."
  },
  {
   "date": "2026-11-22",
@@ -2021,82 +2098,5 @@
   "url": "https://huggingface.co/blog/flux-3",
   "title": "Welcome FLUX.3 Image Klein in Diffusers",
   "summary": ""
- },
- {
-  "date": "2026-10-15",
-  "tag": "New repo",
-  "url": "https://github.com/anujasid/blender-ai-mcp-addon",
-  "title": "New repo: anujasid/blender-ai-mcp-addon (367 stars)",
-  "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
- },
- {
-  "date": "2026-10-15",
-  "tag": "New repo",
-  "url": "https://github.com/LiCinCan/blender-ai-mcp-addon",
-  "title": "New repo: LiCinCan/blender-ai-mcp-addon (716 stars)",
-  "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with OpenAI, ChatGPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon and plugin, copilot for 3D, bpy Python scripting, MCP..."
- },
- {
-  "date": "2026-10-15",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
-  "title": "Apertus 1.5 Release Notes",
-  "summary": ""
- },
- {
-  "date": "2026-10-15",
-  "tag": "New repo",
-  "url": "https://github.com/ShadowSwaps/REA-Reconstruction-Companion",
-  "title": "New repo: ShadowSwaps/REA-Reconstruction-Companion (108 stars)",
-  "summary": "Open-source, model-independent Agent Skill for evidence-based software reconstruction with REA. Optional integration, portable installer, and validation workflows."
- },
- {
-  "date": "2026-10-15",
-  "tag": "New repo",
-  "url": "https://github.com/christos-antono/NPCTalk",
-  "title": "New repo: christos-antono/NPCTalk (206 stars)",
-  "summary": "Make any NPC in any game talk back with Fish Audio: skills, a self-hosted voice server and tools for AI coding agents, with a full GTA V example."
- },
- {
-  "date": "2026-10-14",
-  "tag": "Trending",
-  "url": "https://huggingface.co/google/embeddinggemma-2",
-  "title": "Trending on Hugging Face: google/embeddinggemma-2",
-  "summary": "Task: feature-extraction. 2173 likes, 135175 downloads."
- },
- {
-  "date": "2026-10-14",
-  "tag": "Trending",
-  "url": "https://huggingface.co/jialinyyzz/humanizer",
-  "title": "Trending on Hugging Face: jialinyyzz/humanizer",
-  "summary": "Task: text-generation. 1576 likes, 65616 downloads."
- },
- {
-  "date": "2026-10-14",
-  "tag": "Trending",
-  "url": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo",
-  "title": "Trending on Hugging Face: Qwen/Qwen-Image-2.1-Turbo",
-  "summary": "Task: text-to-image. 740 likes, 12704 downloads."
- },
- {
-  "date": "2026-10-14",
-  "tag": "Trending",
-  "url": "https://huggingface.co/abenzerps/Qwen-Image-2.1-Uncensored-Quantized",
-  "title": "Trending on Hugging Face: abenzerps/Qwen-Image-2.1-Uncensored-Quantized",
-  "summary": "Task: text-to-image. 4250 likes, 2315771 downloads."
- },
- {
-  "date": "2026-10-14",
-  "tag": "Trending",
-  "url": "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B",
-  "title": "Trending on Hugging Face: openbmb/MiniCPM-V-4.7-35B-A3B",
-  "summary": "Task: image-text-to-text. 528 likes, 4157 downloads."
- },
- {
-  "date": "2026-10-14",
-  "tag": "Trending",
-  "url": "https://huggingface.co/autotrust/JEV-35B",
-  "title": "Trending on Hugging Face: autotrust/JEV-35B",
-  "summary": "Task: text-classification. 712 likes, 27970 downloads."
  }
 ]

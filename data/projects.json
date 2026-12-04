@@ -1,5 +1,45 @@
 [
  {
+  "name": "how-to-train-your-gpt-zh",
+  "url": "l0K1ngg/how-to-train-your-gpt-zh",
+  "license": "MIT",
+  "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+  "usage": "git clone https://github.com/l0K1ngg/how-to-train-your-gpt-zh.git\n# see the README for setup",
+  "found": "2026-12-04"
+ },
+ {
+  "name": "awesome-ai-archviz",
+  "url": "QuantGeekDev/awesome-ai-archviz",
+  "license": "CC0-1.0",
+  "desc": "A curated list of open-source and source-available AI tools for architectural visualization: photo → plan → 3D → render → walkthrough.",
+  "usage": "git clone https://github.com/QuantGeekDev/awesome-ai-archviz.git\n# see the README for setup",
+  "found": "2026-12-04"
+ },
+ {
+  "name": "GameAnything",
+  "url": "AetherLabsAI/GameAnything",
+  "license": "Apache-2.0",
+  "desc": "Turn anything your like (photos, videos, novels, films, memories) into worlds you can play in games you love. Coding agents (Claude Code, Codex, Gemini CLI, OpenCode…) build, playtest and refine the mod while you just chat.",
+  "usage": "git clone https://github.com/AetherLabsAI/GameAnything.git\n# see the README for setup",
+  "found": "2026-12-04"
+ },
+ {
+  "name": "dictator-win",
+  "url": "sarvarbekabdupattoyev/dictator-win",
+  "license": "Apache-2.0",
+  "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+  "usage": "git clone https://github.com/sarvarbekabdupattoyev/dictator-win.git\n# see the README for setup",
+  "found": "2026-12-04"
+ },
+ {
+  "name": "scholar-board",
+  "url": "Donglai-Wang/scholar-board",
+  "license": "MIT",
+  "desc": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
+  "usage": "git clone https://github.com/Donglai-Wang/scholar-board.git\n# see the README for setup",
+  "found": "2026-12-04"
+ },
+ {
   "name": "flyx",
   "url": "enwove/flyx",
   "license": "Apache-2.0",
@@ -278,45 +318,5 @@
   "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
   "usage": "git clone https://github.com/YellowLaborerMarket/Gemini-Config-Checker-.git\n# see the README for setup",
   "found": "2026-11-27"
- },
- {
-  "name": "Gemini-Config-Checker-",
-  "url": "WinnerSpecialist/Gemini-Config-Checker-",
-  "license": "Apache-2.0",
-  "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
-  "usage": "git clone https://github.com/WinnerSpecialist/Gemini-Config-Checker-.git\n# see the README for setup",
-  "found": "2026-11-27"
- },
- {
-  "name": "Gemini-Config-Checker-",
-  "url": "WireProvostPucker/Gemini-Config-Checker-",
-  "license": "Apache-2.0",
-  "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
-  "usage": "git clone https://github.com/WireProvostPucker/Gemini-Config-Checker-.git\n# see the README for setup",
-  "found": "2026-11-27"
- },
- {
-  "name": "enterprise-support-agent-v2",
-  "url": "KaelLee335/enterprise-support-agent-v2",
-  "license": "MIT",
-  "desc": "面向电商售后场景的 Python Agent 全栈演示：FastAPI、SQLite、LangChain/LangGraph、Chroma RAG、Vue 与 Langfuse。涵盖租户权限、人工审批、MockShop/物流集成与评估。",
-  "usage": "git clone https://github.com/KaelLee335/enterprise-support-agent-v2.git\n# see the README for setup",
-  "found": "2026-11-27"
- },
- {
-  "name": "openset-llm",
-  "url": "opensetlabs/openset-llm",
-  "license": "MIT",
-  "desc": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
-  "usage": "git clone https://github.com/opensetlabs/openset-llm.git\n# see the README for setup",
-  "found": "2026-11-26"
- },
- {
-  "name": "llm.asm",
-  "url": "alesha-pro/llm.asm",
-  "license": "MIT",
-  "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-  "usage": "git clone https://github.com/alesha-pro/llm.asm.git\n# see the README for setup",
-  "found": "2026-11-26"
  }
 ]
