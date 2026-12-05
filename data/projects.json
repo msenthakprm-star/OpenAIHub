@@ -1,5 +1,37 @@
 [
  {
+  "name": "llm.asm",
+  "url": "alesha-pro/llm.asm",
+  "license": "MIT",
+  "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+  "usage": "git clone https://github.com/alesha-pro/llm.asm.git\n# see the README for setup",
+  "found": "2026-12-05"
+ },
+ {
+  "name": "mit-institute-free-ai-api",
+  "url": "rinbayconra1977/mit-institute-free-ai-api",
+  "license": "MIT",
+  "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+  "usage": "git clone https://github.com/rinbayconra1977/mit-institute-free-ai-api.git\n# see the README for setup",
+  "found": "2026-12-05"
+ },
+ {
+  "name": "blender-ai-mcp-addon",
+  "url": "okimesem1983/blender-ai-mcp-addon",
+  "license": "MIT",
+  "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+  "usage": "git clone https://github.com/okimesem1983/blender-ai-mcp-addon.git\n# see the README for setup",
+  "found": "2026-12-05"
+ },
+ {
+  "name": "open-higgsfield-ai-generator",
+  "url": "Dayaalamfarab1/open-higgsfield-ai-generator",
+  "license": "MIT",
+  "desc": "Open Higgsfield AI Generator: Unified AI Image and Video Creation",
+  "usage": "git clone https://github.com/Dayaalamfarab1/open-higgsfield-ai-generator.git\n# see the README for setup",
+  "found": "2026-12-05"
+ },
+ {
   "name": "how-to-train-your-gpt-zh",
   "url": "l0K1ngg/how-to-train-your-gpt-zh",
   "license": "MIT",
@@ -286,37 +318,5 @@
   "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
   "usage": "git clone https://github.com/Violetnyudress/Gemini-Config-Checker-.git\n# see the README for setup",
   "found": "2026-11-28"
- },
- {
-  "name": "grand-tour-codebase-walkthrough",
-  "url": "abhinavsaini1/grand-tour-codebase-walkthrough",
-  "license": "MIT",
-  "desc": "Grand Tour: Interactive Codebase Architecture Walkthrough and Verification Quiz",
-  "usage": "git clone https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough.git\n# see the README for setup",
-  "found": "2026-11-28"
- },
- {
-  "name": "final-round-ai-desktop",
-  "url": "thebodytheory01-commits/final-round-ai-desktop",
-  "license": "MIT",
-  "desc": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
-  "usage": "git clone https://github.com/thebodytheory01-commits/final-round-ai-desktop.git\n# see the README for setup",
-  "found": "2026-11-28"
- },
- {
-  "name": "home-mate",
-  "url": "yes999zc/home-mate",
-  "license": "AGPL-3.0",
-  "desc": "Self-hosted AI home companion core (Rust + Vue 3): adaptive full/--slim builds, streaming voice, multi-room mesh, direct Hermes Master Brain & LAN auto-discovery.",
-  "usage": "git clone https://github.com/yes999zc/home-mate.git\n# see the README for setup",
-  "found": "2026-11-28"
- },
- {
-  "name": "Gemini-Config-Checker-",
-  "url": "YellowLaborerMarket/Gemini-Config-Checker-",
-  "license": "Apache-2.0",
-  "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
-  "usage": "git clone https://github.com/YellowLaborerMarket/Gemini-Config-Checker-.git\n# see the README for setup",
-  "found": "2026-11-27"
  }
 ]

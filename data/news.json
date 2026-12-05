@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-05",
+  "tag": "Trending",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+  "title": "Trending on Hugging Face: Qwen/Qwen4-35B-A3B-FP8",
+  "summary": "Task: image-text-to-text. 476 likes, 36015 downloads."
+ },
+ {
   "date": "2026-12-04",
   "tag": "Trending",
   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -33,6 +40,27 @@
   "url": "https://huggingface.co/blog/qwen4",
   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
   "summary": ""
+ },
+ {
+  "date": "2026-12-04",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-04",
+  "tag": "New repo",
+  "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+  "title": "New repo: rinbayconra1977/mit-institute-free-ai-api (703 stars)",
+  "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever."
+ },
+ {
+  "date": "2026-12-04",
+  "tag": "New repo",
+  "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+  "title": "New repo: okimesem1983/blender-ai-mcp-addon (689 stars)",
+  "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
  },
  {
   "date": "2026-12-03",
@@ -236,6 +264,13 @@
   "url": "https://github.com/Donglai-Wang/scholar-board",
   "title": "New repo: Donglai-Wang/scholar-board (218 stars)",
   "summary": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)"
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "New repo",
+  "url": "https://github.com/Dayaalamfarab1/open-higgsfield-ai-generator",
+  "title": "New repo: Dayaalamfarab1/open-higgsfield-ai-generator (119 stars)",
+  "summary": "Open Higgsfield AI Generator: Unified AI Image and Video Creation"
  },
  {
   "date": "2026-11-28",
@@ -2062,41 +2097,6 @@
   "tag": "Blog",
   "url": "https://huggingface.co/blog/reflection-beam",
   "title": "Welcome Beam: a 501B open model you can own, customize, and scale",
-  "summary": ""
- },
- {
-  "date": "2026-10-16",
-  "tag": "New repo",
-  "url": "https://github.com/ztt0216/MyAgent",
-  "title": "New repo: ztt0216/MyAgent (172 stars)",
-  "summary": "从零实现的通用 Agent Runtime：Agent Loop、权限、MCP、子 Agent、上下文折叠与 Skills 自进化"
- },
- {
-  "date": "2026-10-15",
-  "tag": "Trending",
-  "url": "https://huggingface.co/fishaudio/drama-3",
-  "title": "Trending on Hugging Face: fishaudio/drama-3",
-  "summary": "Task: text-to-speech. 375 likes, 4048 downloads."
- },
- {
-  "date": "2026-10-15",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1",
-  "title": "Granite Switch 4.1: Chat, Decisions, and Speech from One Endpoint",
-  "summary": ""
- },
- {
-  "date": "2026-10-15",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/meta-muse-spark-open",
-  "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
-  "summary": ""
- },
- {
-  "date": "2026-10-15",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/flux-3",
-  "title": "Welcome FLUX.3 Image Klein in Diffusers",
   "summary": ""
  }
 ]
