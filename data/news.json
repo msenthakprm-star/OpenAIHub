@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-06",
+  "tag": "Trending",
+  "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "title": "Trending on Hugging Face: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "summary": "Task: image-text-to-text. 950 likes, 1876298 downloads."
+ },
+ {
+  "date": "2026-12-06",
+  "tag": "Trending",
+  "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+  "title": "Trending on Hugging Face: google/medgemma-2-26B-A4B-it",
+  "summary": "Task: image-text-to-text. 403 likes, 5446 downloads."
+ },
+ {
   "date": "2026-12-05",
   "tag": "Trending",
   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
@@ -2084,19 +2098,5 @@
   "url": "https://huggingface.co/baidu/Unlimited-OCR",
   "title": "Trending on Hugging Face: baidu/Unlimited-OCR",
   "summary": "Task: image-text-to-text. 4725 likes, 1262307 downloads."
- },
- {
-  "date": "2026-10-16",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/nvidia/scaling-indic-pretraining",
-  "title": "Scaling Indic Pretraining: 2.8 Trillion Tokens and an Open Data Generation Pipeline",
-  "summary": ""
- },
- {
-  "date": "2026-10-16",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/reflection-beam",
-  "title": "Welcome Beam: a 501B open model you can own, customize, and scale",
-  "summary": ""
  }
 ]
