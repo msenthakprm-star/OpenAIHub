@@ -1,5 +1,61 @@
 [
  {
+  "name": "Game-Anything",
+  "url": "HKUDS/Game-Anything",
+  "license": "MIT",
+  "desc": "Game-Anything: Play Games. Learn Anything",
+  "usage": "git clone https://github.com/HKUDS/Game-Anything.git\n# see the README for setup",
+  "found": "2026-12-08"
+ },
+ {
+  "name": "rust-blender-mcp",
+  "url": "EL4CTEO/rust-blender-mcp",
+  "license": "Apache-2.0",
+  "desc": "Blender MCP, in Rust. 20x faster tool calls.",
+  "usage": "git clone https://github.com/EL4CTEO/rust-blender-mcp.git\n# see the README for setup",
+  "found": "2026-12-08"
+ },
+ {
+  "name": "meshmuse",
+  "url": "liebridunin1973/meshmuse",
+  "license": "MIT",
+  "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+  "usage": "git clone https://github.com/liebridunin1973/meshmuse.git\n# see the README for setup",
+  "found": "2026-12-08"
+ },
+ {
+  "name": "nanolize",
+  "url": "NVlabs/nanolize",
+  "license": "Apache-2.0",
+  "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD",
+  "usage": "git clone https://github.com/NVlabs/nanolize.git\n# see the README for setup",
+  "found": "2026-12-08"
+ },
+ {
+  "name": "pawn",
+  "url": "d3xvn/pawn",
+  "license": "MIT",
+  "desc": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+  "usage": "git clone https://github.com/d3xvn/pawn.git\n# see the README for setup",
+  "found": "2026-12-08"
+ },
+ {
+  "name": "patchmind-free-api-for-blender",
+  "url": "onuncapca1973/patchmind-free-api-for-blender",
+  "license": "GPL-3.0",
+  "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+  "usage": "git clone https://github.com/onuncapca1973/patchmind-free-api-for-blender.git\n# see the README for setup",
+  "found": "2026-12-08"
+ },
+ {
+  "name": "Open-Higgsfield",
+  "url": "synvia-corp/Open-Higgsfield",
+  "license": "MIT",
+  "desc": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+  "usage": "git clone https://github.com/synvia-corp/Open-Higgsfield.git\n# see the README for setup",
+  "found": "2026-12-08"
+ },
+ {
   "name": "grand-tour-codebase-walkthrough",
   "url": "abhinavsaini1/grand-tour-codebase-walkthrough",
   "license": "MIT",
@@ -262,61 +318,5 @@
   "desc": "Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF",
   "usage": "git clone https://github.com/Haruhi764/OmniCAD-Skill.git\n# see the README for setup",
   "found": "2026-11-29"
- },
- {
-  "name": "BioSignal-Guided-LLM-Reinforcement-Learning",
-  "url": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-  "license": "MIT",
-  "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-  "usage": "git clone https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning.git\n# see the README for setup",
-  "found": "2026-11-29"
- },
- {
-  "name": "dsh-workbuddy",
-  "url": "LIUFelix2004/dsh-workbuddy",
-  "license": "MIT",
-  "desc": "Import WorkBuddy accounts into DeepSeek Harness as model providers: one route per account, full model list, per-account credit balance, and an automatic workaround for the gateway 11128 channel check.",
-  "usage": "git clone https://github.com/LIUFelix2004/dsh-workbuddy.git\n# see the README for setup",
-  "found": "2026-11-29"
- },
- {
-  "name": "omniroute-explorer",
-  "url": "titisseptian-SS/omniroute-explorer",
-  "license": "MIT",
-  "desc": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
-  "usage": "git clone https://github.com/titisseptian-SS/omniroute-explorer.git\n# see the README for setup",
-  "found": "2026-11-29"
- },
- {
-  "name": "ai-visual-prompt-cookbook",
-  "url": "SenpaiSpide664/ai-visual-prompt-cookbook",
-  "license": "MIT",
-  "desc": "AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
-  "usage": "git clone https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook.git\n# see the README for setup",
-  "found": "2026-11-29"
- },
- {
-  "name": "ai-tutor",
-  "url": "lynote-ai/ai-tutor",
-  "license": "MIT",
-  "desc": "Self-hosted AI tutor and learning assistant for self-study, e-learning, and exam prep. Turn study notes, PDFs, and lecture notes into a chapter learning path and a quiz. It only teaches a sentence it can quote. Bring your own...",
-  "usage": "git clone https://github.com/lynote-ai/ai-tutor.git\n# see the README for setup",
-  "found": "2026-11-29"
- },
- {
-  "name": "pxc",
-  "url": "phil-haderer/pxc",
-  "license": "Apache-2.0",
-  "desc": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows and Linux (tested on Linux Mint).",
-  "usage": "git clone https://github.com/phil-haderer/pxc.git\n# see the README for setup",
-  "found": "2026-11-29"
- },
- {
-  "name": "Gemini-Config-Checker-",
-  "url": "VortexHostFeel/Gemini-Config-Checker-",
-  "license": "Apache-2.0",
-  "desc": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
-  "usage": "git clone https://github.com/VortexHostFeel/Gemini-Config-Checker-.git\n# see the README for setup",
-  "found": "2026-11-28"
  }
 ]

@@ -1,5 +1,54 @@
 [
  {
+  "date": "2026-12-08",
+  "tag": "Trending",
+  "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "title": "Trending on Hugging Face: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "summary": "Task: image-text-to-text. 957 likes, 951905 downloads."
+ },
+ {
+  "date": "2026-12-08",
+  "tag": "Trending",
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+  "title": "Trending on Hugging Face: CohereLabs/cohere-transcribe-2.0",
+  "summary": "Task: automatic-speech-recognition. 402 likes, 3334 downloads."
+ },
+ {
+  "date": "2026-12-08",
+  "tag": "Trending",
+  "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+  "title": "Trending on Hugging Face: openbmb/MiniCPM5-15B-A2.5B",
+  "summary": "Task: text-generation. 987 likes, 22164 downloads."
+ },
+ {
+  "date": "2026-12-08",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/ssh-post-quantum",
+  "title": "Post-quantum SSH on the Hub",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-07",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "title": "Harness Adapters for All, Now!",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-07",
+  "tag": "New repo",
+  "url": "https://github.com/liebridunin1973/meshmuse",
+  "title": "New repo: liebridunin1973/meshmuse (746 stars)",
+  "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
+ },
+ {
+  "date": "2026-12-07",
+  "tag": "New repo",
+  "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+  "title": "New repo: onuncapca1973/patchmind-free-api-for-blender (610 stars)",
+  "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed."
+ },
+ {
   "date": "2026-12-06",
   "tag": "Trending",
   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
@@ -12,6 +61,20 @@
   "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
   "title": "Trending on Hugging Face: google/medgemma-2-26B-A4B-it",
   "summary": "Task: image-text-to-text. 403 likes, 5446 downloads."
+ },
+ {
+  "date": "2026-12-06",
+  "tag": "New repo",
+  "url": "https://github.com/HKUDS/Game-Anything",
+  "title": "New repo: HKUDS/Game-Anything (3459 stars)",
+  "summary": "Game-Anything: Play Games. Learn Anything"
+ },
+ {
+  "date": "2026-12-06",
+  "tag": "New repo",
+  "url": "https://github.com/d3xvn/pawn",
+  "title": "New repo: d3xvn/pawn (320 stars)",
+  "summary": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark"
  },
  {
   "date": "2026-12-05",
@@ -77,6 +140,20 @@
   "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
  },
  {
+  "date": "2026-12-04",
+  "tag": "New repo",
+  "url": "https://github.com/NVlabs/nanolize",
+  "title": "New repo: NVlabs/nanolize (399 stars)",
+  "summary": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD"
+ },
+ {
+  "date": "2026-12-04",
+  "tag": "New repo",
+  "url": "https://github.com/synvia-corp/Open-Higgsfield",
+  "title": "New repo: synvia-corp/Open-Higgsfield (200 stars)",
+  "summary": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT."
+ },
+ {
   "date": "2026-12-03",
   "tag": "Blog",
   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
@@ -96,6 +173,13 @@
   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
   "title": "New repo: sarvarbekabdupattoyev/dictator-win (670 stars)",
   "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules."
+ },
+ {
+  "date": "2026-12-03",
+  "tag": "New repo",
+  "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+  "title": "New repo: EL4CTEO/rust-blender-mcp (974 stars)",
+  "summary": "Blender MCP, in Rust. 20x faster tool calls."
  },
  {
   "date": "2026-12-02",
@@ -2014,89 +2098,5 @@
   "url": "https://huggingface.co/blog/hf-torchtpu",
   "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
   "summary": ""
- },
- {
-  "date": "2026-10-20",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/anylanguagemodel-1-0",
-  "title": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
-  "summary": ""
- },
- {
-  "date": "2026-10-19",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/hf-torchneuron",
-  "title": "TorchNeuron: running HF models on AWS Trainium is easier than ever",
-  "summary": ""
- },
- {
-  "date": "2026-10-19",
-  "tag": "New repo",
-  "url": "https://github.com/C4rohan/Lampline",
-  "title": "New repo: C4rohan/Lampline (252 stars)",
-  "summary": "Build AI phone agents on your own computer and test every change with an AI caller. Open source, runs free with no API keys, cents per call with your own keys. Imports Dialogflow CX."
- },
- {
-  "date": "2026-10-19",
-  "tag": "New repo",
-  "url": "https://github.com/kukemc/bili-cli",
-  "title": "New repo: kukemc/bili-cli (211 stars)",
-  "summary": "为 AI Agent 设计的哔哩哔哩命令行工具：扫码登录、看视频、评论、私信、发动态、投稿，全部 JSON 输出"
- },
- {
-  "date": "2026-10-18",
-  "tag": "Trending",
-  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-  "title": "Trending on Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash-1017",
-  "summary": "Task: image-text-to-text. 1174 likes, 10233 downloads."
- },
- {
-  "date": "2026-10-18",
-  "tag": "Trending",
-  "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein",
-  "title": "Trending on Hugging Face: black-forest-labs/flux-3-image-klein",
-  "summary": "Task: image-to-image. 466 likes, 52315 downloads."
- },
- {
-  "date": "2026-10-18",
-  "tag": "New repo",
-  "url": "https://github.com/langchain-ai/design-agent",
-  "title": "New repo: langchain-ai/design-agent (186 stars)",
-  "summary": "Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built on Deep Agents."
- },
- {
-  "date": "2026-10-17",
-  "tag": "Trending",
-  "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
-  "title": "Trending on Hugging Face: black-forest-labs/flux-3-image-klein-comfy",
-  "summary": "Task: image-to-image. 534 likes, 224108 downloads."
- },
- {
-  "date": "2026-10-17",
-  "tag": "Trending",
-  "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
-  "title": "Trending on Hugging Face: meta-models/Muse-Spark-Open-816B-A42B",
-  "summary": "Task: image-text-to-text. 464 likes, 1600 downloads."
- },
- {
-  "date": "2026-10-17",
-  "tag": "New repo",
-  "url": "https://github.com/eliasbiondo/antirion",
-  "title": "New repo: eliasbiondo/antirion (262 stars)",
-  "summary": "⚡ The fastest open-source AI gateway — one Rust binary with a built-in console to route, secure, budget and observe every LLM call across OpenAI, Anthropic, Gemini, Bedrock and more."
- },
- {
-  "date": "2026-10-16",
-  "tag": "Trending",
-  "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
-  "title": "Trending on Hugging Face: LiquidAI/LFM2.5-24B-A2B",
-  "summary": "Task: text-generation. 404 likes, 9356 downloads."
- },
- {
-  "date": "2026-10-16",
-  "tag": "Trending",
-  "url": "https://huggingface.co/baidu/Unlimited-OCR",
-  "title": "Trending on Hugging Face: baidu/Unlimited-OCR",
-  "summary": "Task: image-text-to-text. 4725 likes, 1262307 downloads."
  }
 ]
