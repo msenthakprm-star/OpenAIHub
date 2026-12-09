@@ -1,5 +1,37 @@
 [
  {
+  "name": "sleepytoken",
+  "url": "erkamyaman/sleepytoken",
+  "license": "MIT",
+  "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+  "usage": "git clone https://github.com/erkamyaman/sleepytoken.git\n# see the README for setup",
+  "found": "2026-12-09"
+ },
+ {
+  "name": "omniroute-explorer",
+  "url": "titisseptian-SS/omniroute-explorer",
+  "license": "MIT",
+  "desc": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
+  "usage": "git clone https://github.com/titisseptian-SS/omniroute-explorer.git\n# see the README for setup",
+  "found": "2026-12-09"
+ },
+ {
+  "name": "ai-visual-prompt-cookbook",
+  "url": "SenpaiSpide664/ai-visual-prompt-cookbook",
+  "license": "MIT",
+  "desc": "AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
+  "usage": "git clone https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook.git\n# see the README for setup",
+  "found": "2026-12-09"
+ },
+ {
+  "name": "stable-diffusion-guide",
+  "url": "wahidmukhtar76/stable-diffusion-guide",
+  "license": "MIT",
+  "desc": "Stable Diffusion Guide: A Well-Researched, Honest, and Explored Overview",
+  "usage": "git clone https://github.com/wahidmukhtar76/stable-diffusion-guide.git\n# see the README for setup",
+  "found": "2026-12-09"
+ },
+ {
   "name": "Game-Anything",
   "url": "HKUDS/Game-Anything",
   "license": "MIT",
@@ -286,37 +318,5 @@
   "desc": "Fooocus, Fooocus Windows x64 Portable, Fooocus Local AI WebUI FP8 CUDA Download, Fooocus Fp8",
   "usage": "git clone https://github.com/protobufrafters13/fooocus-fp8.git\n# see the README for setup",
   "found": "2026-11-30"
- },
- {
-  "name": "open-intelligent-ui",
-  "url": "wzc520pyfm/open-intelligent-ui",
-  "license": "MIT",
-  "desc": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
-  "usage": "git clone https://github.com/wzc520pyfm/open-intelligent-ui.git\n# see the README for setup",
-  "found": "2026-11-30"
- },
- {
-  "name": "poe2brain",
-  "url": "lifan-builds/poe2brain",
-  "license": "GPL-3.0",
-  "desc": "Agent-native Path of Exile 2 (0.5.5) intelligence engine & live web workbench: headless LuaJIT PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV & 2AM filters (45 CLI+MCP tools, GPL-3.0)",
-  "usage": "git clone https://github.com/lifan-builds/poe2brain.git\n# see the README for setup",
-  "found": "2026-11-30"
- },
- {
-  "name": "inference-optimisation-skill",
-  "url": "sybil-solutions/inference-optimisation-skill",
-  "license": "MIT",
-  "desc": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
-  "usage": "git clone https://github.com/sybil-solutions/inference-optimisation-skill.git\n# see the README for setup",
-  "found": "2026-11-29"
- },
- {
-  "name": "OmniCAD-Skill",
-  "url": "Haruhi764/OmniCAD-Skill",
-  "license": "MIT",
-  "desc": "Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF",
-  "usage": "git clone https://github.com/Haruhi764/OmniCAD-Skill.git\n# see the README for setup",
-  "found": "2026-11-29"
  }
 ]

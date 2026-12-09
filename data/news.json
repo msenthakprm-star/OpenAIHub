@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-09",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-09",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-09",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/recall-eval",
+  "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "summary": ""
+ },
+ {
   "date": "2026-12-08",
   "tag": "Trending",
   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -26,6 +47,20 @@
   "url": "https://huggingface.co/blog/ssh-post-quantum",
   "title": "Post-quantum SSH on the Hub",
   "summary": ""
+ },
+ {
+  "date": "2026-12-08",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/allenai/specter3",
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-08",
+  "tag": "New repo",
+  "url": "https://github.com/erkamyaman/sleepytoken",
+  "title": "New repo: erkamyaman/sleepytoken (504 stars)",
+  "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
  },
  {
   "date": "2026-12-07",
@@ -369,6 +404,13 @@
   "url": "https://github.com/Dayaalamfarab1/open-higgsfield-ai-generator",
   "title": "New repo: Dayaalamfarab1/open-higgsfield-ai-generator (119 stars)",
   "summary": "Open Higgsfield AI Generator: Unified AI Image and Video Creation"
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "New repo",
+  "url": "https://github.com/wahidmukhtar76/stable-diffusion-guide",
+  "title": "New repo: wahidmukhtar76/stable-diffusion-guide (118 stars)",
+  "summary": "Stable Diffusion Guide: A Well-Researched, Honest, and Explored Overview"
  },
  {
   "date": "2026-11-28",
@@ -2056,47 +2098,5 @@
   "url": "https://github.com/helloianneo/ian-xhs-carousel",
   "title": "New repo: helloianneo/ian-xhs-carousel (209 stars)",
   "summary": "把文章、案例或笔记排成 3:4 小红书图文 | 1080×1440 | 20 个母版 | 浅色 / 深色 | Claude Code Skill"
- },
- {
-  "date": "2026-10-21",
-  "tag": "New repo",
-  "url": "https://github.com/h9-tec/ai-roadmap-2026",
-  "title": "New repo: h9-tec/ai-roadmap-2026 (167 stars)",
-  "summary": "AI Roadmap 2026: a beginner's path through Foundations, LLM Engineering, Agents, Evaluation, and Production, with verified free resources and a mini-project per layer"
- },
- {
-  "date": "2026-10-20",
-  "tag": "Trending",
-  "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT",
-  "title": "Trending on Hugging Face: OpenMOSS-Team/MOSS-Image-SFT",
-  "summary": "Task: text-to-image. 467 likes, 4547 downloads."
- },
- {
-  "date": "2026-10-20",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/mps-pytorch-2-15",
-  "title": "MPS in PyTorch 2.15",
-  "summary": ""
- },
- {
-  "date": "2026-10-20",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/allenai/fairstress",
-  "title": "FairStress: A deeper evaluation of fairness in LLM decision-making",
-  "summary": ""
- },
- {
-  "date": "2026-10-20",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/ibm-research/altk-evolve-bc",
-  "title": "ALTK-Evolve: How learned memory tops the τ²-bench leaderboard on customer service tasks without a frontier model",
-  "summary": ""
- },
- {
-  "date": "2026-10-20",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/hf-torchtpu",
-  "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
-  "summary": ""
  }
 ]
