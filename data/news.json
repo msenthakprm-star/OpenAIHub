@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-10",
+  "tag": "Trending",
+  "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+  "title": "Trending on Hugging Face: ideogram-ai/Ideogram-4.6-dev",
+  "summary": "Task: image-to-image. 612 likes, 1481 downloads."
+ },
+ {
+  "date": "2026-12-10",
+  "tag": "Trending",
+  "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+  "title": "Trending on Hugging Face: Nanbeige/Nanbeige4.3-3B",
+  "summary": "Task: text-generation. 612 likes, 2847 downloads."
+ },
+ {
+  "date": "2026-12-10",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "title": "The Open Data Behind Nemotron Models",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-10",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "title": "Training the next Olmo with Google Cloud TPUs",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-10",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-10",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/phonon-15-languages",
+  "title": "Phonon TTS now speaks 15 languages",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-10",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/color-speech",
+  "title": "Accelerating Color’s beta development with open models",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-10",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-10",
+  "tag": "New repo",
+  "url": "https://github.com/51bodila/all-uncensored-ai",
+  "title": "New repo: 51bodila/all-uncensored-ai (629 stars)",
+  "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+ },
+ {
   "date": "2026-12-09",
   "tag": "Blog",
   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -19,6 +82,13 @@
   "url": "https://huggingface.co/blog/recall-eval",
   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
   "summary": ""
+ },
+ {
+  "date": "2026-12-09",
+  "tag": "New repo",
+  "url": "https://github.com/Misakago/langcore-live2d-studio",
+  "title": "New repo: Misakago/langcore-live2d-studio (1581 stars)",
+  "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
  },
  {
   "date": "2026-12-08",
@@ -215,6 +285,13 @@
   "url": "https://github.com/EL4CTEO/rust-blender-mcp",
   "title": "New repo: EL4CTEO/rust-blender-mcp (974 stars)",
   "summary": "Blender MCP, in Rust. 20x faster tool calls."
+ },
+ {
+  "date": "2026-12-03",
+  "tag": "New repo",
+  "url": "https://github.com/DanielSYN/SAFEAI",
+  "title": "New repo: DanielSYN/SAFEAI (123 stars)",
+  "summary": "AI agent that audits your own web apps and APIs from an external attacker's perspective: recon, vuln discovery and a prioritized fix report."
  },
  {
   "date": "2026-12-02",
@@ -2021,82 +2098,5 @@
   "url": "https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1",
   "title": "Ensemble forecasting with IBM Granite time-series models",
   "summary": ""
- },
- {
-  "date": "2026-10-22",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-  "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
-  "summary": ""
- },
- {
-  "date": "2026-10-22",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/allenai/olmoearth-v1-3",
-  "title": "OlmoEarth v1.3: State-of-the-art embeddings for the whole planet",
-  "summary": ""
- },
- {
-  "date": "2026-10-22",
-  "tag": "New repo",
-  "url": "https://github.com/stockedge/manga-generator",
-  "title": "New repo: stockedge/manga-generator (114 stars)",
-  "summary": "原作から脚本・画像生成・組版・PDF出力まで進める、Codex向け漫画制作ツール"
- },
- {
-  "date": "2026-10-22",
-  "tag": "New repo",
-  "url": "https://github.com/wici-ai/inferssd",
-  "title": "New repo: wici-ai/inferssd (245 stars)",
-  "summary": "Run models larger than your RAM or VRAM by streaming MoE experts from SSD. Built on llama.cpp."
- },
- {
-  "date": "2026-10-21",
-  "tag": "Trending",
-  "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base",
-  "title": "Trending on Hugging Face: OpenMOSS-Team/MOSS-Image-Base",
-  "summary": "Task: text-to-image. 447 likes, 4344 downloads."
- },
- {
-  "date": "2026-10-21",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/nvidia/simready-central-assets-robotics-ai-factories",
-  "title": "Announcing SimReady Central: An Open Library of Simulation-Ready 3D Assets for Robotics and AI Factories",
-  "summary": ""
- },
- {
-  "date": "2026-10-21",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/nvidia/kumo-relational",
-  "title": "NVIDIA Kumo Relational Outperforms Supervised Machine Learning on Relational Data, No Training Required",
-  "summary": ""
- },
- {
-  "date": "2026-10-21",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
-  "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
-  "summary": ""
- },
- {
-  "date": "2026-10-21",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
-  "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
-  "summary": ""
- },
- {
-  "date": "2026-10-21",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/ibm-granite/granite-speech-5",
-  "title": "Granite Speech 5.0: Transcribe, Translate, and Attribute more Accurately and Faster",
-  "summary": ""
- },
- {
-  "date": "2026-10-21",
-  "tag": "New repo",
-  "url": "https://github.com/helloianneo/ian-xhs-carousel",
-  "title": "New repo: helloianneo/ian-xhs-carousel (209 stars)",
-  "summary": "把文章、案例或笔记排成 3:4 小红书图文 | 1080×1440 | 20 个母版 | 浅色 / 深色 | Claude Code Skill"
  }
 ]

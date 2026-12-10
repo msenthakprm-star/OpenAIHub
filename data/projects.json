@@ -1,5 +1,29 @@
 [
  {
+  "name": "all-uncensored-ai",
+  "url": "51bodila/all-uncensored-ai",
+  "license": "MIT",
+  "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+  "usage": "git clone https://github.com/51bodila/all-uncensored-ai.git\n# see the README for setup",
+  "found": "2026-12-10"
+ },
+ {
+  "name": "langcore-live2d-studio",
+  "url": "Misakago/langcore-live2d-studio",
+  "license": "AGPL-3.0",
+  "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+  "usage": "git clone https://github.com/Misakago/langcore-live2d-studio.git\n# see the README for setup",
+  "found": "2026-12-10"
+ },
+ {
+  "name": "SAFEAI",
+  "url": "DanielSYN/SAFEAI",
+  "license": "MIT",
+  "desc": "AI agent that audits your own web apps and APIs from an external attacker's perspective: recon, vuln discovery and a prioritized fix report.",
+  "usage": "git clone https://github.com/DanielSYN/SAFEAI.git\n# see the README for setup",
+  "found": "2026-12-10"
+ },
+ {
   "name": "sleepytoken",
   "url": "erkamyaman/sleepytoken",
   "license": "MIT",
@@ -293,30 +317,6 @@
   "license": "MIT",
   "desc": "FaceFusion, FaceFusion Windows x64 Portable, FaceFusion Local AI WebUI FP8 CUDA Download, Facefusion Fp8",
   "usage": "git clone https://github.com/closure5573/facefusion-fp8.git\n# see the README for setup",
-  "found": "2026-11-30"
- },
- {
-  "name": "applio-fp8",
-  "url": "lrahimi24/applio-fp8",
-  "license": "MIT",
-  "desc": "Applio, Applio Windows x64 Portable, Applio Local AI WebUI FP8 CUDA Download, Applio Fp8",
-  "usage": "git clone https://github.com/lrahimi24/applio-fp8.git\n# see the README for setup",
-  "found": "2026-11-30"
- },
- {
-  "name": "t2i-fp8",
-  "url": "seleniumartifact/t2i-fp8",
-  "license": "MIT",
-  "desc": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
-  "usage": "git clone https://github.com/seleniumartifact/t2i-fp8.git\n# see the README for setup",
-  "found": "2026-11-30"
- },
- {
-  "name": "fooocus-fp8",
-  "url": "protobufrafters13/fooocus-fp8",
-  "license": "MIT",
-  "desc": "Fooocus, Fooocus Windows x64 Portable, Fooocus Local AI WebUI FP8 CUDA Download, Fooocus Fp8",
-  "usage": "git clone https://github.com/protobufrafters13/fooocus-fp8.git\n# see the README for setup",
   "found": "2026-11-30"
  }
 ]
