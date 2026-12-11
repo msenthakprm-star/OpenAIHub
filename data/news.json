@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-11",
+  "tag": "Trending",
+  "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+  "title": "Trending on Hugging Face: strata-engine/Qwen4-35B-A3B-Strata",
+  "summary": "Task: text-generation. 904 likes, 1458348 downloads."
+ },
+ {
+  "date": "2026-12-11",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/training-swarms-part-2",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-11",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/hf-s3ream",
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "summary": ""
+ },
+ {
   "date": "2026-12-10",
   "tag": "Trending",
   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
@@ -61,6 +82,13 @@
   "url": "https://github.com/51bodila/all-uncensored-ai",
   "title": "New repo: 51bodila/all-uncensored-ai (629 stars)",
   "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+ },
+ {
+  "date": "2026-12-10",
+  "tag": "New repo",
+  "url": "https://github.com/Jonnyhlkw/muse-xkit",
+  "title": "New repo: Jonnyhlkw/muse-xkit (251 stars)",
+  "summary": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only."
  },
  {
   "date": "2026-12-09",
@@ -2069,34 +2097,6 @@
   "tag": "Blog",
   "url": "https://huggingface.co/blog/allenai/litpivot",
   "title": "LitPivot: Developing research ideas through dynamic contextualization within the literature landscape",
-  "summary": ""
- },
- {
-  "date": "2026-10-23",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/torch-neuronx-model-support",
-  "title": "Does Your Model Run on AWS Trainium? Look It Up",
-  "summary": ""
- },
- {
-  "date": "2026-10-23",
-  "tag": "New repo",
-  "url": "https://github.com/wahaha-potato/mcd-coupon-xray",
-  "title": "New repo: wahaha-potato/mcd-coupon-xray (107 stars)",
-  "summary": "麦麦省的券谁都能领，但领了不等于楼下那家店认。一键领全后逐家门店校验哪张券真的能核销，并算出券后实付，直接回答「去哪家店、用哪张券、省多少钱」。基于麦当劳 MCP。"
- },
- {
-  "date": "2026-10-22",
-  "tag": "Trending",
-  "url": "https://huggingface.co/RecursiveSI/flint",
-  "title": "Trending on Hugging Face: RecursiveSI/flint",
-  "summary": "Task: text-generation. 381 likes, 420 downloads."
- },
- {
-  "date": "2026-10-22",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1",
-  "title": "Ensemble forecasting with IBM Granite time-series models",
   "summary": ""
  }
 ]

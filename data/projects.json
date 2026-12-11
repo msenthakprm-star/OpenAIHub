@@ -1,5 +1,13 @@
 [
  {
+  "name": "muse-xkit",
+  "url": "Jonnyhlkw/muse-xkit",
+  "license": "MIT",
+  "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+  "usage": "git clone https://github.com/Jonnyhlkw/muse-xkit.git\n# see the README for setup",
+  "found": "2026-12-11"
+ },
+ {
   "name": "all-uncensored-ai",
   "url": "51bodila/all-uncensored-ai",
   "license": "MIT",
@@ -310,13 +318,5 @@
   "desc": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU",
   "usage": "git clone https://github.com/TalyxTerminal/TalyxTerminal.git\n# see the README for setup",
   "found": "2026-12-02"
- },
- {
-  "name": "facefusion-fp8",
-  "url": "closure5573/facefusion-fp8",
-  "license": "MIT",
-  "desc": "FaceFusion, FaceFusion Windows x64 Portable, FaceFusion Local AI WebUI FP8 CUDA Download, Facefusion Fp8",
-  "usage": "git clone https://github.com/closure5573/facefusion-fp8.git\n# see the README for setup",
-  "found": "2026-11-30"
  }
 ]
