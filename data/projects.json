@@ -1,5 +1,13 @@
 [
  {
+  "name": "factpack",
+  "url": "Horace-Maxwell/factpack",
+  "license": "Apache-2.0",
+  "desc": "📰 Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to your chat. Self-hosted, <$1/day. | 个人每日新闻简报助手",
+  "usage": "git clone https://github.com/Horace-Maxwell/factpack.git\n# see the README for setup",
+  "found": "2026-12-12"
+ },
+ {
   "name": "muse-xkit",
   "url": "Jonnyhlkw/muse-xkit",
   "license": "MIT",
@@ -309,14 +317,6 @@
   "license": "GPL-3.0",
   "desc": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
   "usage": "git clone https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G.git\n# see the README for setup",
-  "found": "2026-12-02"
- },
- {
-  "name": "TalyxTerminal",
-  "url": "TalyxTerminal/TalyxTerminal",
-  "license": "Apache-2.0",
-  "desc": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU",
-  "usage": "git clone https://github.com/TalyxTerminal/TalyxTerminal.git\n# see the README for setup",
   "found": "2026-12-02"
  }
 ]

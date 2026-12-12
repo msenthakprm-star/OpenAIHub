@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-12",
+  "tag": "Trending",
+  "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+  "title": "Trending on Hugging Face: ideogram-ai/Ideogram-4.6-dev-Comfy",
+  "summary": "Task: image-to-image. 713 likes, 226219 downloads."
+ },
+ {
+  "date": "2026-12-12",
+  "tag": "Trending",
+  "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+  "title": "Trending on Hugging Face: ACE-Music/ACE-Music-V1-Flash",
+  "summary": "Task: text-to-audio. 415 likes, 1251 downloads."
+ },
+ {
   "date": "2026-12-11",
   "tag": "Trending",
   "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
@@ -516,6 +530,13 @@
   "url": "https://github.com/wahidmukhtar76/stable-diffusion-guide",
   "title": "New repo: wahidmukhtar76/stable-diffusion-guide (118 stars)",
   "summary": "Stable Diffusion Guide: A Well-Researched, Honest, and Explored Overview"
+ },
+ {
+  "date": "2026-11-30",
+  "tag": "New repo",
+  "url": "https://github.com/Horace-Maxwell/factpack",
+  "title": "New repo: Horace-Maxwell/factpack (142 stars)",
+  "summary": "📰 Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to your chat. Self-hosted, <$1/day. | 个人每日新闻简报助手"
  },
  {
   "date": "2026-11-28",
@@ -2077,26 +2098,5 @@
   "url": "https://github.com/xiaozhangup/Oh-My-McDonald",
   "title": "New repo: xiaozhangup/Oh-My-McDonald (120 stars)",
   "summary": "基于麦当劳官方 MCP 的对话式 AI Skill，支持餐品推荐、门店比价、优惠查询、营养计算和探索记录，并通过 Python 生成体素风格分享图片。"
- },
- {
-  "date": "2026-10-23",
-  "tag": "Trending",
-  "url": "https://huggingface.co/Comfy-Org/MOSS-Image",
-  "title": "Trending on Hugging Face: Comfy-Org/MOSS-Image",
-  "summary": "Task: n/a. 383 likes, 1606363 downloads."
- },
- {
-  "date": "2026-10-23",
-  "tag": "Trending",
-  "url": "https://huggingface.co/XHToken/Spark-X2.6-4B",
-  "title": "Trending on Hugging Face: XHToken/Spark-X2.6-4B",
-  "summary": "Task: text-generation. 386 likes, 1060 downloads."
- },
- {
-  "date": "2026-10-23",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/allenai/litpivot",
-  "title": "LitPivot: Developing research ideas through dynamic contextualization within the literature landscape",
-  "summary": ""
  }
 ]
