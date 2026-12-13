@@ -105,6 +105,13 @@
   "summary": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only."
  },
  {
+  "date": "2026-12-10",
+  "tag": "New repo",
+  "url": "https://github.com/HyunSeob/droidpod",
+  "title": "New repo: HyunSeob/droidpod (145 stars)",
+  "summary": "Standalone Android Remote MCP server with embedded Tailscale Funnel, OAuth 2.0, Accessibility tree, and Notification RemoteInput"
+ },
+ {
   "date": "2026-12-09",
   "tag": "Blog",
   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -222,6 +229,13 @@
   "url": "https://github.com/d3xvn/pawn",
   "title": "New repo: d3xvn/pawn (320 stars)",
   "summary": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark"
+ },
+ {
+  "date": "2026-12-06",
+  "tag": "New repo",
+  "url": "https://github.com/gogoymh/ontology-anything",
+  "title": "New repo: gogoymh/ontology-anything (524 stars)",
+  "summary": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine."
  },
  {
   "date": "2026-12-05",
@@ -2084,19 +2098,5 @@
   "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
   "title": "Trending on Hugging Face: Qwen/Qwen3.8-27B",
   "summary": "Task: image-text-to-text. 18309 likes, 7851161 downloads."
- },
- {
-  "date": "2026-10-24",
-  "tag": "New repo",
-  "url": "https://github.com/rddmwmddr/android-ad-cleaner",
-  "title": "New repo: rddmwmddr/android-ad-cleaner (374 stars)",
-  "summary": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。"
- },
- {
-  "date": "2026-10-24",
-  "tag": "New repo",
-  "url": "https://github.com/xiaozhangup/Oh-My-McDonald",
-  "title": "New repo: xiaozhangup/Oh-My-McDonald (120 stars)",
-  "summary": "基于麦当劳官方 MCP 的对话式 AI Skill，支持餐品推荐、门店比价、优惠查询、营养计算和探索记录，并通过 Python 生成体素风格分享图片。"
  }
 ]

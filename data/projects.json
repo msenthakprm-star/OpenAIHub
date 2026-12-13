@@ -1,5 +1,21 @@
 [
  {
+  "name": "ontology-anything",
+  "url": "gogoymh/ontology-anything",
+  "license": "Apache-2.0",
+  "desc": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+  "usage": "git clone https://github.com/gogoymh/ontology-anything.git\n# see the README for setup",
+  "found": "2026-12-13"
+ },
+ {
+  "name": "droidpod",
+  "url": "HyunSeob/droidpod",
+  "license": "MIT",
+  "desc": "Standalone Android Remote MCP server with embedded Tailscale Funnel, OAuth 2.0, Accessibility tree, and Notification RemoteInput",
+  "usage": "git clone https://github.com/HyunSeob/droidpod.git\n# see the README for setup",
+  "found": "2026-12-13"
+ },
+ {
   "name": "factpack",
   "url": "Horace-Maxwell/factpack",
   "license": "Apache-2.0",
@@ -301,22 +317,6 @@
   "license": "AGPL-3.0",
   "desc": "Generate high-quality 3D assets. Fast \"image->3d->retopo->texture\" pipeline. For game devs with 8GB+ vram",
   "usage": "git clone https://github.com/IgorAherne/Spellcast3d.git\n# see the README for setup",
-  "found": "2026-12-02"
- },
- {
-  "name": "agy-fast",
-  "url": "INK-Q/agy-fast",
-  "license": "MIT",
-  "desc": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-  "usage": "git clone https://github.com/INK-Q/agy-fast.git\n# see the README for setup",
-  "found": "2026-12-02"
- },
- {
-  "name": "MCP-SuperAssistant-G",
-  "url": "andrewngcanton-gif/MCP-SuperAssistant-G",
-  "license": "GPL-3.0",
-  "desc": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
-  "usage": "git clone https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G.git\n# see the README for setup",
   "found": "2026-12-02"
  }
 ]
