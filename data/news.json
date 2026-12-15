@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-15",
+  "tag": "Trending",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "title": "Trending on Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "summary": "Task: image-text-to-text. 2032 likes, 0 downloads."
+ },
+ {
+  "date": "2026-12-14",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+  "summary": ""
+ },
+ {
   "date": "2026-12-12",
   "tag": "Trending",
   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
@@ -238,11 +252,25 @@
   "summary": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine."
  },
  {
+  "date": "2026-12-06",
+  "tag": "New repo",
+  "url": "https://github.com/clipy-recorder/video-to-markdown",
+  "title": "New repo: clipy-recorder/video-to-markdown (418 stars)",
+  "summary": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy."
+ },
+ {
   "date": "2026-12-05",
   "tag": "Trending",
   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
   "title": "Trending on Hugging Face: Qwen/Qwen4-35B-A3B-FP8",
   "summary": "Task: image-text-to-text. 476 likes, 36015 downloads."
+ },
+ {
+  "date": "2026-12-05",
+  "tag": "New repo",
+  "url": "https://github.com/Richard5087/taste-atlas",
+  "title": "New repo: Richard5087/taste-atlas (155 stars)",
+  "summary": "An atlas of human beauty, craft, and timeless ideas across 7 pillars, 21 domains, and 81 motifs — connected by reasoned cross-domain bridges."
  },
  {
   "date": "2026-12-04",
@@ -313,6 +341,13 @@
   "url": "https://github.com/synvia-corp/Open-Higgsfield",
   "title": "New repo: synvia-corp/Open-Higgsfield (200 stars)",
   "summary": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT."
+ },
+ {
+  "date": "2026-12-04",
+  "tag": "New repo",
+  "url": "https://github.com/Seren0721/Biaz",
+  "title": "New repo: Seren0721/Biaz (252 stars)",
+  "summary": "Baiz（白泽）· Android 应用与后端 API 本地安全审查工作台"
  },
  {
   "date": "2026-12-03",
@@ -2063,40 +2098,5 @@
   "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
   "title": "Trending on Hugging Face: MiniMaxAI/MiniMax-M3.1-Flash",
   "summary": "Task: image-text-to-text. 333 likes, 7355 downloads."
- },
- {
-  "date": "2026-10-25",
-  "tag": "New repo",
-  "url": "https://github.com/jadezane6634-ops/dsh-purge-flash",
-  "title": "New repo: jadezane6634-ops/dsh-purge-flash (151 stars)",
-  "summary": "DSH稳定高效的破甲插件： 常驻1,597token +零宿主补丁（可与dsh-purge共存）+ 三层技能路由+ 分级 prefill + 拒答自我强化阶梯+ finish_reason 四路分流 状态查询: /flash light"
- },
- {
-  "date": "2026-10-25",
-  "tag": "New repo",
-  "url": "https://github.com/patch-gg/trompe",
-  "title": "New repo: patch-gg/trompe (150 stars)",
-  "summary": "Texture a whole game level from a gray blockout with image models: plan cameras, paint, project, bake. Real shadows, glTF out."
- },
- {
-  "date": "2026-10-25",
-  "tag": "New repo",
-  "url": "https://github.com/jacke-pp/ai-wallet-binance",
-  "title": "New repo: jacke-pp/ai-wallet-binance (111 stars)",
-  "summary": "让任何 AI 用你自己的币安 AI 钱包交易：秒买秒卖、狙击 Agent 专属发射台（Four、Flap、GANG）、AI 专属 Mint、本机交易页面。币安签名，不碰私钥。Let any AI trade with your own Binance AI wallet."
- },
- {
-  "date": "2026-10-25",
-  "tag": "New repo",
-  "url": "https://github.com/ccch1mneyyy/dsh-Go",
-  "title": "New repo: ccch1mneyyy/dsh-Go (1766 stars)",
-  "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
- },
- {
-  "date": "2026-10-24",
-  "tag": "Trending",
-  "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-  "title": "Trending on Hugging Face: Qwen/Qwen3.8-27B",
-  "summary": "Task: image-text-to-text. 18309 likes, 7851161 downloads."
  }
 ]
