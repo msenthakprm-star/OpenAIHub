@@ -7,6 +7,20 @@
   "summary": "Task: image-text-to-text. 571 likes, 4050 downloads."
  },
  {
+  "date": "2026-12-16",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "title": "Hugging Face Memo Series",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "summary": ""
+ },
+ {
   "date": "2026-12-15",
   "tag": "Trending",
   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -2084,19 +2098,5 @@
   "url": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
   "title": "Trending on Hugging Face: ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
   "summary": "Task: text-generation. 371 likes, 1105751 downloads."
- },
- {
-  "date": "2026-10-27",
-  "tag": "Trending",
-  "url": "https://huggingface.co/InternScience/Sage-A1.5",
-  "title": "Trending on Hugging Face: InternScience/Sage-A1.5",
-  "summary": "Task: text-generation. 323 likes, 6613 downloads."
- },
- {
-  "date": "2026-10-27",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/LiquidAI/lfm3",
-  "title": "Build specialized multimodal models with LFM3",
-  "summary": ""
  }
 ]
