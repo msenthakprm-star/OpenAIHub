@@ -1,5 +1,29 @@
 [
  {
+  "name": "freefall",
+  "url": "walidboulanouar/freefall",
+  "license": "MIT",
+  "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+  "usage": "git clone https://github.com/walidboulanouar/freefall.git\n# see the README for setup",
+  "found": "2026-12-16"
+ },
+ {
+  "name": "opensky",
+  "url": "saadkamal/opensky",
+  "license": "MIT",
+  "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+  "usage": "git clone https://github.com/saadkamal/opensky.git\n# see the README for setup",
+  "found": "2026-12-16"
+ },
+ {
+  "name": "localdive",
+  "url": "EschatiaLabs/localdive",
+  "license": "Apache-2.0",
+  "desc": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks,...",
+  "usage": "git clone https://github.com/EschatiaLabs/localdive.git\n# see the README for setup",
+  "found": "2026-12-16"
+ },
+ {
   "name": "video-to-markdown",
   "url": "clipy-recorder/video-to-markdown",
   "license": "Apache-2.0",
@@ -294,29 +318,5 @@
   "desc": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
   "usage": "git clone https://github.com/PrivateInverter/ComfyUI.git\n# see the README for setup",
   "found": "2026-12-03"
- },
- {
-  "name": "wechat-notify-agent",
-  "url": "xuliang2024/wechat-notify-agent",
-  "license": "MIT",
-  "desc": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
-  "usage": "git clone https://github.com/xuliang2024/wechat-notify-agent.git\n# see the README for setup",
-  "found": "2026-12-03"
- },
- {
-  "name": "claude-ready",
-  "url": "shifulegend/claude-ready",
-  "license": "MIT",
-  "desc": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
-  "usage": "git clone https://github.com/shifulegend/claude-ready.git\n# see the README for setup",
-  "found": "2026-12-03"
- },
- {
-  "name": "PiBot",
-  "url": "w01fb0ss/PiBot",
-  "license": "Apache-2.0",
-  "desc": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
-  "usage": "git clone https://github.com/w01fb0ss/PiBot.git\n# see the README for setup",
-  "found": "2026-12-02"
  }
 ]

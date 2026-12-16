@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-16",
+  "tag": "Trending",
+  "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+  "title": "Trending on Hugging Face: ukisai/Swift-Qwen4-35B-A3B",
+  "summary": "Task: image-text-to-text. 571 likes, 4050 downloads."
+ },
+ {
   "date": "2026-12-15",
   "tag": "Trending",
   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -7,11 +14,67 @@
   "summary": "Task: image-text-to-text. 2032 likes, 0 downloads."
  },
  {
+  "date": "2026-12-15",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/diffusersjs",
+  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/phonon-small",
+  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "tag": "New repo",
+  "url": "https://github.com/walidboulanouar/freefall",
+  "title": "New repo: walidboulanouar/freefall (7547 stars)",
+  "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+ },
+ {
+  "date": "2026-12-15",
+  "tag": "New repo",
+  "url": "https://github.com/EschatiaLabs/localdive",
+  "title": "New repo: EschatiaLabs/localdive (188 stars)",
+  "summary": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks,..."
+ },
+ {
   "date": "2026-12-14",
   "tag": "Blog",
   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
   "summary": ""
+ },
+ {
+  "date": "2026-12-14",
+  "tag": "New repo",
+  "url": "https://github.com/saadkamal/opensky",
+  "title": "New repo: saadkamal/opensky (946 stars)",
+  "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
  },
  {
   "date": "2026-12-12",
@@ -2035,68 +2098,5 @@
   "url": "https://huggingface.co/blog/LiquidAI/lfm3",
   "title": "Build specialized multimodal models with LFM3",
   "summary": ""
- },
- {
-  "date": "2026-10-27",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/allenai/novelty-bench",
-  "title": "Can we trust LLMs to judge whether a research idea is novel?",
-  "summary": ""
- },
- {
-  "date": "2026-10-27",
-  "tag": "New repo",
-  "url": "https://github.com/patch-gg/anymove",
-  "title": "New repo: patch-gg/anymove (281 stars)",
-  "summary": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out."
- },
- {
-  "date": "2026-10-27",
-  "tag": "New repo",
-  "url": "https://github.com/jackwener/DeepseekHarness-Android",
-  "title": "New repo: jackwener/DeepseekHarness-Android (435 stars)",
-  "summary": "免 ROOT 免 Termux，一个 APK 在安卓手机上跑 DeepSeek Harness。引擎内嵌 App 进程 · 读屏操作 App · 改系统设置 · 定时/条件自动化 · 可选 Shizuku"
- },
- {
-  "date": "2026-10-27",
-  "tag": "New repo",
-  "url": "https://github.com/jackwener/DSH-Android",
-  "title": "New repo: jackwener/DSH-Android (587 stars)",
-  "summary": "免 ROOT 免 Termux，一个 APK 在安卓手机上跑 DeepSeek Harness。引擎内嵌 App 进程 · 读屏操作 App · 改系统设置 · 定时/条件自动化 · 可选 Shizuku"
- },
- {
-  "date": "2026-10-27",
-  "tag": "New repo",
-  "url": "https://github.com/modelflare-ai/AnyModelBot",
-  "title": "New repo: modelflare-ai/AnyModelBot (1291 stars)",
-  "summary": "🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and 70+ more through one Modelflare key. Reach them in the app,..."
- },
- {
-  "date": "2026-10-26",
-  "tag": "Trending",
-  "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B",
-  "title": "Trending on Hugging Face: Nanbeige/Nanbeige4.3-33B",
-  "summary": "Task: text-generation. 524 likes, 2787 downloads."
- },
- {
-  "date": "2026-10-26",
-  "tag": "New repo",
-  "url": "https://github.com/JunWan666/astrbot-for-android",
-  "title": "New repo: JunWan666/astrbot-for-android (205 stars)",
-  "summary": "在 Android 手机上本地部署和管理 AstrBot 与 NapCat，内置 PRoot Ubuntu 运行环境，支持原生管理界面、WebUI、日志、备份恢复和独立更新，无需 Root。"
- },
- {
-  "date": "2026-10-26",
-  "tag": "New repo",
-  "url": "https://github.com/PapilotAI/papilot",
-  "title": "New repo: PapilotAI/papilot (145 stars)",
-  "summary": "Next-Generation AI LaTeX Editor: Don't read or write LaTeX. Just work on the PDF."
- },
- {
-  "date": "2026-10-25",
-  "tag": "Trending",
-  "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
-  "title": "Trending on Hugging Face: MiniMaxAI/MiniMax-M3.1-Flash",
-  "summary": "Task: image-text-to-text. 333 likes, 7355 downloads."
  }
 ]
