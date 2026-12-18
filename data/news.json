@@ -1,10 +1,59 @@
 [
  {
+  "date": "2026-12-18",
+  "tag": "Trending",
+  "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "title": "Trending on Hugging Face: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "summary": "Task: n/a. 1196 likes, 6081 downloads."
+ },
+ {
+  "date": "2026-12-18",
+  "tag": "Trending",
+  "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+  "title": "Trending on Hugging Face: mistralai/NemoChonk-Flash-422B-A24B-Preview",
+  "summary": "Task: n/a. 437 likes, 1840 downloads."
+ },
+ {
+  "date": "2026-12-18",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "summary": ""
+ },
+ {
   "date": "2026-12-17",
   "tag": "Trending",
   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
   "title": "Trending on Hugging Face: SteelmanLabs/Dexter-1-0.8B",
   "summary": "Task: robotics. 586 likes, 2962 downloads."
+ },
+ {
+  "date": "2026-12-17",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-17",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-17",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-17",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/smolswarm",
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "summary": ""
  },
  {
   "date": "2026-12-16",
@@ -294,6 +343,27 @@
   "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
  },
  {
+  "date": "2026-12-08",
+  "tag": "New repo",
+  "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+  "title": "New repo: ThinkOffApp/tensorfold-iphone (432 stars)",
+  "summary": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0."
+ },
+ {
+  "date": "2026-12-08",
+  "tag": "New repo",
+  "url": "https://github.com/MultipleAIModels/multimodels-nodejs-script",
+  "title": "New repo: MultipleAIModels/multimodels-nodejs-script (113 stars)",
+  "summary": "AblitModels is a unified AI API platform providing access to multiple AI models, including uncensored and abliterated LLMs. Built for developers, it simplifies model integration through a single API for AI applications, agents,..."
+ },
+ {
+  "date": "2026-12-08",
+  "tag": "New repo",
+  "url": "https://github.com/MultipleAIModels/multimodels-python-script",
+  "title": "New repo: MultipleAIModels/multimodels-python-script (100 stars)",
+  "summary": "AblitModels is a unified AI API platform that gives developers access to multiple AI models through one API."
+ },
+ {
   "date": "2026-12-07",
   "tag": "Blog",
   "url": "https://huggingface.co/blog/harness-adapters-for-all",
@@ -362,6 +432,13 @@
   "url": "https://github.com/clipy-recorder/video-to-markdown",
   "title": "New repo: clipy-recorder/video-to-markdown (418 stars)",
   "summary": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy."
+ },
+ {
+  "date": "2026-12-06",
+  "tag": "New repo",
+  "url": "https://github.com/clipy-recorder/claude-watch-video",
+  "title": "New repo: clipy-recorder/claude-watch-video (461 stars)",
+  "summary": "Let Claude watch videos: /watch a YouTube video, a Loom link or an MP4 in Claude Code (or Codex, Cursor) and get answers with timestamps. No account. Powered by Clipy."
  },
  {
   "date": "2026-12-05",
@@ -2021,82 +2098,5 @@
   "url": "https://github.com/aa1143/NamiAgent",
   "title": "New repo: aa1143/NamiAgent (186 stars)",
   "summary": "零基础入门 AI Agent 的基础教程。不只是教程，也是一个能在本地跑起来的 Agent：读写文件、执行命令、MCP、长期记忆，自带网页端看清每一步。从 100 行最小循环开始，一课加一个能力，最后拆解 Claude Code、Codex 等主流 Agent"
- },
- {
-  "date": "2026-10-30",
-  "tag": "New repo",
-  "url": "https://github.com/RunanywhereAI/trnrt",
-  "title": "New repo: RunanywhereAI/trnrt (799 stars)",
-  "summary": "The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token context, OpenAI-compatible API. By RunAnywhere."
- },
- {
-  "date": "2026-10-30",
-  "tag": "New repo",
-  "url": "https://github.com/Juneo-Lab/decision-forge",
-  "title": "New repo: Juneo-Lab/decision-forge (308 stars)",
-  "summary": "Compile organizational policy into verifiable decision training data."
- },
- {
-  "date": "2026-10-29",
-  "tag": "Trending",
-  "url": "https://huggingface.co/tencent/Hy-SimulMT-30B-A3B-FP8",
-  "title": "Trending on Hugging Face: tencent/Hy-SimulMT-30B-A3B-FP8",
-  "summary": "Task: translation. 454 likes, 396 downloads."
- },
- {
-  "date": "2026-10-29",
-  "tag": "Trending",
-  "url": "https://huggingface.co/LiquidAI/LFM3-1.7B",
-  "title": "Trending on Hugging Face: LiquidAI/LFM3-1.7B",
-  "summary": "Task: text-generation. 441 likes, 15885 downloads."
- },
- {
-  "date": "2026-10-29",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/anydecisionmodel",
-  "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
-  "summary": ""
- },
- {
-  "date": "2026-10-29",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-  "title": "Granite Switch 4.1.1 — Update models like you update software",
-  "summary": ""
- },
- {
-  "date": "2026-10-29",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/announcing-project-protostar",
-  "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
-  "summary": ""
- },
- {
-  "date": "2026-10-29",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/mistral-large4",
-  "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
-  "summary": ""
- },
- {
-  "date": "2026-10-29",
-  "tag": "New repo",
-  "url": "https://github.com/wangzan101/Mika",
-  "title": "New repo: wangzan101/Mika (367 stars)",
-  "summary": "Mika — 你手机上的私人 AI 助理，替你操作 App、上网、把事办成。An on-device AI agent for Android that operates apps and the web to get things done for you."
- },
- {
-  "date": "2026-10-29",
-  "tag": "New repo",
-  "url": "https://github.com/mdiri-ai/SoduWork",
-  "title": "New repo: mdiri-ai/SoduWork (292 stars)",
-  "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted."
- },
- {
-  "date": "2026-10-28",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
-  "title": "NVIDIA Nemotron 3.5 Transcribe and Granary v2: Intelligent Multilingual Transcription You Can Prompt and Adapt",
-  "summary": ""
  }
 ]
