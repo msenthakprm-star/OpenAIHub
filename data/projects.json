@@ -1,5 +1,13 @@
 [
  {
+  "name": "stardive",
+  "url": "DanielOu1208/stardive",
+  "license": "Apache-2.0",
+  "desc": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+  "usage": "git clone https://github.com/DanielOu1208/stardive.git\n# see the README for setup",
+  "found": "2026-12-19"
+ },
+ {
   "name": "claude-watch-video",
   "url": "clipy-recorder/claude-watch-video",
   "license": "Apache-2.0",
@@ -309,14 +317,6 @@
   "license": "CC0-1.0",
   "desc": "A curated list of open-source and source-available AI tools for architectural visualization: photo → plan → 3D → render → walkthrough.",
   "usage": "git clone https://github.com/QuantGeekDev/awesome-ai-archviz.git\n# see the README for setup",
-  "found": "2026-12-04"
- },
- {
-  "name": "GameAnything",
-  "url": "AetherLabsAI/GameAnything",
-  "license": "Apache-2.0",
-  "desc": "Turn anything your like (photos, videos, novels, films, memories) into worlds you can play in games you love. Coding agents (Claude Code, Codex, Gemini CLI, OpenCode…) build, playtest and refine the mod while you just chat.",
-  "usage": "git clone https://github.com/AetherLabsAI/GameAnything.git\n# see the README for setup",
   "found": "2026-12-04"
  }
 ]

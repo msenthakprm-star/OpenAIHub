@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-19",
+  "tag": "Trending",
+  "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+  "title": "Trending on Hugging Face: meta-models/Muse-Glimmer-1.5-30B",
+  "summary": "Task: image-text-to-text. 519 likes, 4645 downloads."
+ },
+ {
+  "date": "2026-12-19",
+  "tag": "Trending",
+  "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+  "title": "Trending on Hugging Face: LoyalAI/loyal-6gb",
+  "summary": "Task: text-generation. 518 likes, 219511 downloads."
+ },
+ {
   "date": "2026-12-18",
   "tag": "Trending",
   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -18,6 +32,13 @@
   "tag": "Blog",
   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-18",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
   "summary": ""
  },
  {
@@ -82,6 +103,13 @@
   "url": "https://github.com/huizhi-ai/AI-IAM",
   "title": "New repo: huizhi-ai/AI-IAM (422 stars)",
   "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)"
+ },
+ {
+  "date": "2026-12-16",
+  "tag": "New repo",
+  "url": "https://github.com/DanielOu1208/stardive",
+  "title": "New repo: DanielOu1208/stardive (485 stars)",
+  "summary": "Voice-driven agent that operates an iPhone in real time, running on the phone."
  },
  {
   "date": "2026-12-15",
@@ -2070,33 +2098,5 @@
   "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
   "title": "Trending on Hugging Face: mistralai/Mistral-Large-4-1T-A52B",
   "summary": "Task: image-text-to-text. 1291 likes, 1239 downloads."
- },
- {
-  "date": "2026-10-30",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/nvidia/nemotron-halloween",
-  "title": "nemotron-halloween",
-  "summary": ""
- },
- {
-  "date": "2026-10-30",
-  "tag": "New repo",
-  "url": "https://github.com/N1nEmAn/sapper-v2",
-  "title": "New repo: N1nEmAn/sapper-v2 (286 stars)",
-  "summary": "Autonomous pentest legion — AI commander + worker swarm + layered fact-intent graph. 3rd Tencent Intelligent Attack-Defense online champion (634 teams · 8h unattended · 1B tokens beat 4.5B). The Nüwa Test: give AIs..."
- },
- {
-  "date": "2026-10-30",
-  "tag": "New repo",
-  "url": "https://github.com/boardshogunfluctuate/Capri-AI",
-  "title": "New repo: boardshogunfluctuate/Capri-AI (286 stars)",
-  "summary": "⚡ Tell your PC what to do. Capri is a cyberpunk AI agent that works with your files, projects and code through Claude Code, Codex or Antigravity. Windows installer, no terminal. Fan-made, not affiliated with CD PROJEKT RED."
- },
- {
-  "date": "2026-10-30",
-  "tag": "New repo",
-  "url": "https://github.com/aa1143/NamiAgent",
-  "title": "New repo: aa1143/NamiAgent (186 stars)",
-  "summary": "零基础入门 AI Agent 的基础教程。不只是教程，也是一个能在本地跑起来的 Agent：读写文件、执行命令、MCP、长期记忆，自带网页端看清每一步。从 100 行最小循环开始，一课加一个能力，最后拆解 Claude Code、Codex 等主流 Agent"
  }
 ]
