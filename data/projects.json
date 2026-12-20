@@ -1,5 +1,45 @@
 [
  {
+  "name": "magpie-armor",
+  "url": "hg552/magpie-armor",
+  "license": "MIT",
+  "desc": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
+  "usage": "git clone https://github.com/hg552/magpie-armor.git\n# see the README for setup",
+  "found": "2026-12-20"
+ },
+ {
+  "name": "jailbreak-ai",
+  "url": "51bodila/jailbreak-ai",
+  "license": "AGPL-3.0",
+  "desc": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+  "usage": "git clone https://github.com/51bodila/jailbreak-ai.git\n# see the README for setup",
+  "found": "2026-12-20"
+ },
+ {
+  "name": "GCPU",
+  "url": "Generated-Computers/GCPU",
+  "license": "Apache-2.0",
+  "desc": "The operating system for AI agents, running entirely inside the GPU.",
+  "usage": "git clone https://github.com/Generated-Computers/GCPU.git\n# see the README for setup",
+  "found": "2026-12-20"
+ },
+ {
+  "name": "claude-jailbreak",
+  "url": "superstresser/claude-jailbreak",
+  "license": "MIT",
+  "desc": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+  "usage": "git clone https://github.com/superstresser/claude-jailbreak.git\n# see the README for setup",
+  "found": "2026-12-20"
+ },
+ {
+  "name": "divemakeup",
+  "url": "web-casa/divemakeup",
+  "license": "Apache-2.0",
+  "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+  "usage": "git clone https://github.com/web-casa/divemakeup.git\n# see the README for setup",
+  "found": "2026-12-20"
+ },
+ {
   "name": "stardive",
   "url": "DanielOu1208/stardive",
   "license": "Apache-2.0",
@@ -278,45 +318,5 @@
   "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
   "usage": "git clone https://github.com/alesha-pro/llm.asm.git\n# see the README for setup",
   "found": "2026-12-05"
- },
- {
-  "name": "mit-institute-free-ai-api",
-  "url": "rinbayconra1977/mit-institute-free-ai-api",
-  "license": "MIT",
-  "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
-  "usage": "git clone https://github.com/rinbayconra1977/mit-institute-free-ai-api.git\n# see the README for setup",
-  "found": "2026-12-05"
- },
- {
-  "name": "blender-ai-mcp-addon",
-  "url": "okimesem1983/blender-ai-mcp-addon",
-  "license": "MIT",
-  "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-  "usage": "git clone https://github.com/okimesem1983/blender-ai-mcp-addon.git\n# see the README for setup",
-  "found": "2026-12-05"
- },
- {
-  "name": "open-higgsfield-ai-generator",
-  "url": "Dayaalamfarab1/open-higgsfield-ai-generator",
-  "license": "MIT",
-  "desc": "Open Higgsfield AI Generator: Unified AI Image and Video Creation",
-  "usage": "git clone https://github.com/Dayaalamfarab1/open-higgsfield-ai-generator.git\n# see the README for setup",
-  "found": "2026-12-05"
- },
- {
-  "name": "how-to-train-your-gpt-zh",
-  "url": "l0K1ngg/how-to-train-your-gpt-zh",
-  "license": "MIT",
-  "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-  "usage": "git clone https://github.com/l0K1ngg/how-to-train-your-gpt-zh.git\n# see the README for setup",
-  "found": "2026-12-04"
- },
- {
-  "name": "awesome-ai-archviz",
-  "url": "QuantGeekDev/awesome-ai-archviz",
-  "license": "CC0-1.0",
-  "desc": "A curated list of open-source and source-available AI tools for architectural visualization: photo → plan → 3D → render → walkthrough.",
-  "usage": "git clone https://github.com/QuantGeekDev/awesome-ai-archviz.git\n# see the README for setup",
-  "found": "2026-12-04"
  }
 ]
