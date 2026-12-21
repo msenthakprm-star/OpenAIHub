@@ -1,5 +1,53 @@
 [
  {
+  "name": "get-cheap-claude",
+  "url": "getcheap-dev/get-cheap-claude",
+  "license": "MIT",
+  "desc": "Claude API 中转测评｜AI中转站分组对比",
+  "usage": "git clone https://github.com/getcheap-dev/get-cheap-claude.git\n# see the README for setup",
+  "found": "2026-12-21"
+ },
+ {
+  "name": "get-cheap-ai",
+  "url": "getcheap-dev/get-cheap-ai",
+  "license": "MIT",
+  "desc": "AI中转站推荐｜API中转站测评排行榜",
+  "usage": "git clone https://github.com/getcheap-dev/get-cheap-ai.git\n# see the README for setup",
+  "found": "2026-12-21"
+ },
+ {
+  "name": "get-cheap-gpt",
+  "url": "getcheap-dev/get-cheap-gpt",
+  "license": "MIT",
+  "desc": "GPT / Codex 中转测评｜AI中转站七日走势与 API 价格",
+  "usage": "git clone https://github.com/getcheap-dev/get-cheap-gpt.git\n# see the README for setup",
+  "found": "2026-12-21"
+ },
+ {
+  "name": "SparkDiffusion",
+  "url": "AlibabaResearch/SparkDiffusion",
+  "license": "Apache-2.0",
+  "desc": "Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090.",
+  "usage": "git clone https://github.com/AlibabaResearch/SparkDiffusion.git\n# see the README for setup",
+  "found": "2026-12-21"
+ },
+ {
+  "name": "zhanggungun-ai-course",
+  "url": "zarockfat/zhanggungun-ai-course",
+  "license": "MIT",
+  "desc": "张滚滚开源的 AI 教学视频《张滚滚的 AI 技能树》｜107 集免费中文动画课，8 个学习阶段，附讲稿、字幕、练习和源码。从零基础学 AI、提示词、知识库、自动化、智能体和编程。",
+  "usage": "git clone https://github.com/zarockfat/zhanggungun-ai-course.git\n# see the README for setup",
+  "found": "2026-12-21"
+ },
+ {
+  "name": "diffusers.js",
+  "url": "zhu-j-faceonlive/diffusers.js",
+  "license": "Apache-2.0",
+  "desc": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
+  "usage": "git clone https://github.com/zhu-j-faceonlive/diffusers.js.git\n# see the README for setup",
+  "found": "2026-12-21"
+ },
+ {
   "name": "magpie-armor",
   "url": "hg552/magpie-armor",
   "license": "MIT",
@@ -270,53 +318,5 @@
   "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD",
   "usage": "git clone https://github.com/NVlabs/nanolize.git\n# see the README for setup",
   "found": "2026-12-08"
- },
- {
-  "name": "pawn",
-  "url": "d3xvn/pawn",
-  "license": "MIT",
-  "desc": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-  "usage": "git clone https://github.com/d3xvn/pawn.git\n# see the README for setup",
-  "found": "2026-12-08"
- },
- {
-  "name": "patchmind-free-api-for-blender",
-  "url": "onuncapca1973/patchmind-free-api-for-blender",
-  "license": "GPL-3.0",
-  "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-  "usage": "git clone https://github.com/onuncapca1973/patchmind-free-api-for-blender.git\n# see the README for setup",
-  "found": "2026-12-08"
- },
- {
-  "name": "Open-Higgsfield",
-  "url": "synvia-corp/Open-Higgsfield",
-  "license": "MIT",
-  "desc": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
-  "usage": "git clone https://github.com/synvia-corp/Open-Higgsfield.git\n# see the README for setup",
-  "found": "2026-12-08"
- },
- {
-  "name": "grand-tour-codebase-walkthrough",
-  "url": "abhinavsaini1/grand-tour-codebase-walkthrough",
-  "license": "MIT",
-  "desc": "Grand Tour: Interactive Codebase Architecture Walkthrough and Verification Quiz",
-  "usage": "git clone https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough.git\n# see the README for setup",
-  "found": "2026-12-06"
- },
- {
-  "name": "final-round-ai-desktop",
-  "url": "thebodytheory01-commits/final-round-ai-desktop",
-  "license": "MIT",
-  "desc": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
-  "usage": "git clone https://github.com/thebodytheory01-commits/final-round-ai-desktop.git\n# see the README for setup",
-  "found": "2026-12-06"
- },
- {
-  "name": "llm.asm",
-  "url": "alesha-pro/llm.asm",
-  "license": "MIT",
-  "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-  "usage": "git clone https://github.com/alesha-pro/llm.asm.git\n# see the README for setup",
-  "found": "2026-12-05"
  }
 ]
