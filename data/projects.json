@@ -1,5 +1,21 @@
 [
  {
+  "name": "MacOverseas",
+  "url": "yushu-ing/MacOverseas",
+  "license": "GPL-3.0",
+  "desc": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on...",
+  "usage": "git clone https://github.com/yushu-ing/MacOverseas.git\n# see the README for setup",
+  "found": "2026-12-22"
+ },
+ {
+  "name": "skyphone",
+  "url": "qybaihe/skyphone",
+  "license": "MIT",
+  "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+  "usage": "git clone https://github.com/qybaihe/skyphone.git\n# see the README for setup",
+  "found": "2026-12-22"
+ },
+ {
   "name": "get-cheap-claude",
   "url": "getcheap-dev/get-cheap-claude",
   "license": "MIT",
@@ -301,22 +317,6 @@
   "license": "Apache-2.0",
   "desc": "Blender MCP, in Rust. 20x faster tool calls.",
   "usage": "git clone https://github.com/EL4CTEO/rust-blender-mcp.git\n# see the README for setup",
-  "found": "2026-12-08"
- },
- {
-  "name": "meshmuse",
-  "url": "liebridunin1973/meshmuse",
-  "license": "MIT",
-  "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-  "usage": "git clone https://github.com/liebridunin1973/meshmuse.git\n# see the README for setup",
-  "found": "2026-12-08"
- },
- {
-  "name": "nanolize",
-  "url": "NVlabs/nanolize",
-  "license": "Apache-2.0",
-  "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD",
-  "usage": "git clone https://github.com/NVlabs/nanolize.git\n# see the README for setup",
   "found": "2026-12-08"
  }
 ]

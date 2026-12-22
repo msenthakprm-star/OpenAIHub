@@ -14,6 +14,20 @@
   "summary": "Task: image-text-to-text. 566 likes, 1540448 downloads."
  },
  {
+  "date": "2026-12-21",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "summary": ""
+ },
+ {
   "date": "2026-12-20",
   "tag": "Trending",
   "url": "https://huggingface.co/apple/FLiTo",
@@ -26,6 +40,13 @@
   "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
   "title": "New repo: zhu-j-faceonlive/diffusers.js (109 stars)",
   "summary": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork."
+ },
+ {
+  "date": "2026-12-20",
+  "tag": "New repo",
+  "url": "https://github.com/qybaihe/skyphone",
+  "title": "New repo: qybaihe/skyphone (698 stars)",
+  "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time."
  },
  {
   "date": "2026-12-19",
@@ -152,6 +173,13 @@
   "url": "https://github.com/DanielOu1208/stardive",
   "title": "New repo: DanielOu1208/stardive (485 stars)",
   "summary": "Voice-driven agent that operates an iPhone in real time, running on the phone."
+ },
+ {
+  "date": "2026-12-16",
+  "tag": "New repo",
+  "url": "https://github.com/yushu-ing/MacOverseas",
+  "title": "New repo: yushu-ing/MacOverseas (1357 stars)",
+  "summary": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on..."
  },
  {
   "date": "2026-12-15",
@@ -2070,33 +2098,5 @@
   "url": "https://huggingface.co/LiquidAI/LFM3-Omni-2B",
   "title": "Trending on Hugging Face: LiquidAI/LFM3-Omni-2B",
   "summary": "Task: any-to-any. 327 likes, 11662 downloads."
- },
- {
-  "date": "2026-11-03",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/transformers-mic",
-  "title": "Transformers Model Integration Contracts",
-  "summary": ""
- },
- {
-  "date": "2026-11-03",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/allenai/statebench",
-  "title": "StateBench: Testing how language models track state changes over long documents",
-  "summary": ""
- },
- {
-  "date": "2026-11-03",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
-  "title": "Palette: teaching a small model to build decks in your design language",
-  "summary": ""
- },
- {
-  "date": "2026-11-03",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/cwe-bench",
-  "title": "CWE-bench v2: More coverage, quality, and transparency",
-  "summary": ""
  }
 ]
