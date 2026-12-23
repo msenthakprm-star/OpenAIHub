@@ -1,5 +1,37 @@
 [
  {
+  "name": "Chotu-TTS",
+  "url": "zhu-j-faceonlive/Chotu-TTS",
+  "license": "Apache-2.0",
+  "desc": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.",
+  "usage": "git clone https://github.com/zhu-j-faceonlive/Chotu-TTS.git\n# see the README for setup",
+  "found": "2026-12-23"
+ },
+ {
+  "name": "piratecontextprotocol",
+  "url": "thom-heinrich/piratecontextprotocol",
+  "license": "MIT",
+  "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is...",
+  "usage": "git clone https://github.com/thom-heinrich/piratecontextprotocol.git\n# see the README for setup",
+  "found": "2026-12-23"
+ },
+ {
+  "name": "claude-jailbreak",
+  "url": "valvo2999/claude-jailbreak",
+  "license": "MIT",
+  "desc": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+  "usage": "git clone https://github.com/valvo2999/claude-jailbreak.git\n# see the README for setup",
+  "found": "2026-12-23"
+ },
+ {
+  "name": "open-skydive",
+  "url": "Valen-Team/open-skydive",
+  "license": "Apache-2.0",
+  "desc": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+  "usage": "git clone https://github.com/Valen-Team/open-skydive.git\n# see the README for setup",
+  "found": "2026-12-23"
+ },
+ {
   "name": "MacOverseas",
   "url": "yushu-ing/MacOverseas",
   "license": "GPL-3.0",
@@ -286,37 +318,5 @@
   "desc": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
   "usage": "git clone https://github.com/titisseptian-SS/omniroute-explorer.git\n# see the README for setup",
   "found": "2026-12-09"
- },
- {
-  "name": "ai-visual-prompt-cookbook",
-  "url": "SenpaiSpide664/ai-visual-prompt-cookbook",
-  "license": "MIT",
-  "desc": "AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
-  "usage": "git clone https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook.git\n# see the README for setup",
-  "found": "2026-12-09"
- },
- {
-  "name": "stable-diffusion-guide",
-  "url": "wahidmukhtar76/stable-diffusion-guide",
-  "license": "MIT",
-  "desc": "Stable Diffusion Guide: A Well-Researched, Honest, and Explored Overview",
-  "usage": "git clone https://github.com/wahidmukhtar76/stable-diffusion-guide.git\n# see the README for setup",
-  "found": "2026-12-09"
- },
- {
-  "name": "Game-Anything",
-  "url": "HKUDS/Game-Anything",
-  "license": "MIT",
-  "desc": "Game-Anything: Play Games. Learn Anything",
-  "usage": "git clone https://github.com/HKUDS/Game-Anything.git\n# see the README for setup",
-  "found": "2026-12-08"
- },
- {
-  "name": "rust-blender-mcp",
-  "url": "EL4CTEO/rust-blender-mcp",
-  "license": "Apache-2.0",
-  "desc": "Blender MCP, in Rust. 20x faster tool calls.",
-  "usage": "git clone https://github.com/EL4CTEO/rust-blender-mcp.git\n# see the README for setup",
-  "found": "2026-12-08"
  }
 ]
