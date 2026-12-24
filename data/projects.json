@@ -1,5 +1,29 @@
 [
  {
+  "name": "inferrax",
+  "url": "erfanzar/inferrax",
+  "license": "MIT",
+  "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+  "usage": "git clone https://github.com/erfanzar/inferrax.git\n# see the README for setup",
+  "found": "2026-12-24"
+ },
+ {
+  "name": "fcode",
+  "url": "ftooling/fcode",
+  "license": "AGPL-3.0",
+  "desc": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+  "usage": "git clone https://github.com/ftooling/fcode.git\n# see the README for setup",
+  "found": "2026-12-24"
+ },
+ {
+  "name": "awesome-gpt-6.3-astra",
+  "url": "fengyiqicoder/awesome-gpt-6.3-astra",
+  "license": "CC0-1.0",
+  "desc": "Awesome GPT-6.3 Astra: 473 live works + 233 video demos people built with OpenAI's GPT-6.3 Astra. Games, 3D worlds, web tools and films, every link checked, in 10 languages.",
+  "usage": "git clone https://github.com/fengyiqicoder/awesome-gpt-6.3-astra.git\n# see the README for setup",
+  "found": "2026-12-24"
+ },
+ {
   "name": "Chotu-TTS",
   "url": "zhu-j-faceonlive/Chotu-TTS",
   "license": "Apache-2.0",
@@ -294,29 +318,5 @@
   "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
   "usage": "git clone https://github.com/Misakago/langcore-live2d-studio.git\n# see the README for setup",
   "found": "2026-12-10"
- },
- {
-  "name": "SAFEAI",
-  "url": "DanielSYN/SAFEAI",
-  "license": "MIT",
-  "desc": "AI agent that audits your own web apps and APIs from an external attacker's perspective: recon, vuln discovery and a prioritized fix report.",
-  "usage": "git clone https://github.com/DanielSYN/SAFEAI.git\n# see the README for setup",
-  "found": "2026-12-10"
- },
- {
-  "name": "sleepytoken",
-  "url": "erkamyaman/sleepytoken",
-  "license": "MIT",
-  "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-  "usage": "git clone https://github.com/erkamyaman/sleepytoken.git\n# see the README for setup",
-  "found": "2026-12-09"
- },
- {
-  "name": "omniroute-explorer",
-  "url": "titisseptian-SS/omniroute-explorer",
-  "license": "MIT",
-  "desc": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
-  "usage": "git clone https://github.com/titisseptian-SS/omniroute-explorer.git\n# see the README for setup",
-  "found": "2026-12-09"
  }
 ]
