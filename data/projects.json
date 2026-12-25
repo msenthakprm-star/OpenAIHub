@@ -1,5 +1,21 @@
 [
  {
+  "name": "oxil",
+  "url": "zach0028/oxil",
+  "license": "Apache-2.0",
+  "desc": "Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (Qwen4 & Mistral 5 95B). https://oxil.dev",
+  "usage": "git clone https://github.com/zach0028/oxil.git\n# see the README for setup",
+  "found": "2026-12-25"
+ },
+ {
+  "name": "DeftHand",
+  "url": "Joker-x-dev/DeftHand",
+  "license": "GPL-3.0",
+  "desc": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
+  "usage": "git clone https://github.com/Joker-x-dev/DeftHand.git\n# see the README for setup",
+  "found": "2026-12-25"
+ },
+ {
   "name": "inferrax",
   "url": "erfanzar/inferrax",
   "license": "MIT",
@@ -302,21 +318,5 @@
   "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
   "usage": "git clone https://github.com/Jonnyhlkw/muse-xkit.git\n# see the README for setup",
   "found": "2026-12-11"
- },
- {
-  "name": "all-uncensored-ai",
-  "url": "51bodila/all-uncensored-ai",
-  "license": "MIT",
-  "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-  "usage": "git clone https://github.com/51bodila/all-uncensored-ai.git\n# see the README for setup",
-  "found": "2026-12-10"
- },
- {
-  "name": "langcore-live2d-studio",
-  "url": "Misakago/langcore-live2d-studio",
-  "license": "AGPL-3.0",
-  "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-  "usage": "git clone https://github.com/Misakago/langcore-live2d-studio.git\n# see the README for setup",
-  "found": "2026-12-10"
  }
 ]

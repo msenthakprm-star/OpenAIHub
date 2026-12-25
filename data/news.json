@@ -357,6 +357,20 @@
   "summary": "Awesome GPT-6.3 Astra: 473 live works + 233 video demos people built with OpenAI's GPT-6.3 Astra. Games, 3D worlds, web tools and films, every link checked, in 10 languages."
  },
  {
+  "date": "2026-12-12",
+  "tag": "New repo",
+  "url": "https://github.com/zach0028/oxil",
+  "title": "New repo: zach0028/oxil (292 stars)",
+  "summary": "Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (Qwen4 & Mistral 5 95B). https://oxil.dev"
+ },
+ {
+  "date": "2026-12-12",
+  "tag": "New repo",
+  "url": "https://github.com/Joker-x-dev/DeftHand",
+  "title": "New repo: Joker-x-dev/DeftHand (290 stars)",
+  "summary": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros."
+ },
+ {
   "date": "2026-12-11",
   "tag": "Trending",
   "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
@@ -2084,19 +2098,5 @@
   "url": "https://huggingface.co/blog/phonon-tts",
   "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
   "summary": ""
- },
- {
-  "date": "2026-11-05",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-  "title": "New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
-  "summary": ""
- },
- {
-  "date": "2026-11-05",
-  "tag": "New repo",
-  "url": "https://github.com/imsai-sh/fish-pocket",
-  "title": "New repo: imsai-sh/fish-pocket (143 stars)",
-  "summary": "Run DeepSeek Harness on iPhone and iPad, with a fully native SwiftUI interface. No computer, no server. 在 iPhone 和 iPad 上本机运行 DeepSeek Harness，界面完全原生。"
  }
 ]
