@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-26",
+  "tag": "Trending",
+  "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+  "title": "Trending on Hugging Face: FermionResearch/Neutrino-2",
+  "summary": "Task: text-generation. 472 likes, 8989 downloads."
+ },
+ {
   "date": "2026-12-24",
   "tag": "Trending",
   "url": "https://huggingface.co/zai-org/GLM-5.4",
@@ -2091,12 +2098,5 @@
   "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
   "title": "Trending on Hugging Face: moonshotai/Kimi-K3.1-Pro",
   "summary": "Task: image-text-to-text. 789 likes, 11658 downloads."
- },
- {
-  "date": "2026-11-05",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/phonon-tts",
-  "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-  "summary": ""
  }
 ]
