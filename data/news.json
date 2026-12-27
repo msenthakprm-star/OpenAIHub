@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-27",
+  "tag": "Trending",
+  "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+  "title": "Trending on Hugging Face: ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+  "summary": "Task: image-text-to-text. 548 likes, 944453 downloads."
+ },
+ {
+  "date": "2026-12-27",
+  "tag": "Trending",
+  "url": "https://huggingface.co/tencent/Hy4.1-flash",
+  "title": "Trending on Hugging Face: tencent/Hy4.1-flash",
+  "summary": "Task: image-text-to-text. 431 likes, 4769 downloads."
+ },
+ {
   "date": "2026-12-26",
   "tag": "Trending",
   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
@@ -2084,19 +2098,5 @@
   "url": "https://github.com/DIYgod/pinky",
   "title": "New repo: DIYgod/pinky (2065 stars)",
   "summary": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone."
- },
- {
-  "date": "2026-11-06",
-  "tag": "New repo",
-  "url": "https://github.com/shany9200/Three",
-  "title": "New repo: shany9200/Three (107 stars)",
-  "summary": "A self-extending AI agent that runs anywhere Termux runs. Writes its own capabilities, remembers across sessions."
- },
- {
-  "date": "2026-11-05",
-  "tag": "Trending",
-  "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-  "title": "Trending on Hugging Face: moonshotai/Kimi-K3.1-Pro",
-  "summary": "Task: image-text-to-text. 789 likes, 11658 downloads."
  }
 ]
