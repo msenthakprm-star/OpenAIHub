@@ -1,5 +1,21 @@
 [
  {
+  "name": "konyok",
+  "url": "oy-ai/konyok",
+  "license": "Apache-2.0",
+  "desc": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+  "usage": "git clone https://github.com/oy-ai/konyok.git\n# see the README for setup",
+  "found": "2026-12-28"
+ },
+ {
+  "name": "bungee",
+  "url": "sherwinvishesh/bungee",
+  "license": "Apache-2.0",
+  "desc": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+  "usage": "git clone https://github.com/sherwinvishesh/bungee.git\n# see the README for setup",
+  "found": "2026-12-28"
+ },
+ {
   "name": "oxil",
   "url": "zach0028/oxil",
   "license": "Apache-2.0",
@@ -302,21 +318,5 @@
   "desc": "Standalone Android Remote MCP server with embedded Tailscale Funnel, OAuth 2.0, Accessibility tree, and Notification RemoteInput",
   "usage": "git clone https://github.com/HyunSeob/droidpod.git\n# see the README for setup",
   "found": "2026-12-13"
- },
- {
-  "name": "factpack",
-  "url": "Horace-Maxwell/factpack",
-  "license": "Apache-2.0",
-  "desc": "📰 Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to your chat. Self-hosted, <$1/day. | 个人每日新闻简报助手",
-  "usage": "git clone https://github.com/Horace-Maxwell/factpack.git\n# see the README for setup",
-  "found": "2026-12-12"
- },
- {
-  "name": "muse-xkit",
-  "url": "Jonnyhlkw/muse-xkit",
-  "license": "MIT",
-  "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-  "usage": "git clone https://github.com/Jonnyhlkw/muse-xkit.git\n# see the README for setup",
-  "found": "2026-12-11"
  }
 ]
