@@ -1,5 +1,37 @@
 [
  {
+  "name": "pretrain-index",
+  "url": "Sudhendra/pretrain-index",
+  "license": "MIT",
+  "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+  "usage": "git clone https://github.com/Sudhendra/pretrain-index.git\n# see the README for setup",
+  "found": "2026-12-29"
+ },
+ {
+  "name": "Superintelligence-1",
+  "url": "CyberTofue/Superintelligence-1",
+  "license": "Apache-2.0",
+  "desc": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+  "usage": "git clone https://github.com/CyberTofue/Superintelligence-1.git\n# see the README for setup",
+  "found": "2026-12-29"
+ },
+ {
+  "name": "BUADive",
+  "url": "AliSharjeell/BUADive",
+  "license": "MIT",
+  "desc": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+  "usage": "git clone https://github.com/AliSharjeell/BUADive.git\n# see the README for setup",
+  "found": "2026-12-29"
+ },
+ {
+  "name": "TerpPilot",
+  "url": "OnlyTerp/TerpPilot",
+  "license": "Apache-2.0",
+  "desc": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+  "usage": "git clone https://github.com/OnlyTerp/TerpPilot.git\n# see the README for setup",
+  "found": "2026-12-29"
+ },
+ {
   "name": "konyok",
   "url": "oy-ai/konyok",
   "license": "Apache-2.0",
@@ -286,37 +318,5 @@
   "desc": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
   "usage": "git clone https://github.com/clipy-recorder/video-to-markdown.git\n# see the README for setup",
   "found": "2026-12-15"
- },
- {
-  "name": "Biaz",
-  "url": "Seren0721/Biaz",
-  "license": "AGPL-3.0",
-  "desc": "Baiz（白泽）· Android 应用与后端 API 本地安全审查工作台",
-  "usage": "git clone https://github.com/Seren0721/Biaz.git\n# see the README for setup",
-  "found": "2026-12-15"
- },
- {
-  "name": "taste-atlas",
-  "url": "Richard5087/taste-atlas",
-  "license": "MIT",
-  "desc": "An atlas of human beauty, craft, and timeless ideas across 7 pillars, 21 domains, and 81 motifs — connected by reasoned cross-domain bridges.",
-  "usage": "git clone https://github.com/Richard5087/taste-atlas.git\n# see the README for setup",
-  "found": "2026-12-15"
- },
- {
-  "name": "ontology-anything",
-  "url": "gogoymh/ontology-anything",
-  "license": "Apache-2.0",
-  "desc": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-  "usage": "git clone https://github.com/gogoymh/ontology-anything.git\n# see the README for setup",
-  "found": "2026-12-13"
- },
- {
-  "name": "droidpod",
-  "url": "HyunSeob/droidpod",
-  "license": "MIT",
-  "desc": "Standalone Android Remote MCP server with embedded Tailscale Funnel, OAuth 2.0, Accessibility tree, and Notification RemoteInput",
-  "usage": "git clone https://github.com/HyunSeob/droidpod.git\n# see the README for setup",
-  "found": "2026-12-13"
  }
 ]

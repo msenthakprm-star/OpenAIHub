@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-29",
+  "tag": "Trending",
+  "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+  "title": "Trending on Hugging Face: neuphonic/neutts-mini-1",
+  "summary": "Task: text-to-speech. 685 likes, 14764 downloads."
+ },
+ {
   "date": "2026-12-28",
   "tag": "Trending",
   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
@@ -33,6 +40,13 @@
   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
   "title": "Trending on Hugging Face: FermionResearch/Neutrino-2",
   "summary": "Task: text-generation. 472 likes, 8989 downloads."
+ },
+ {
+  "date": "2026-12-25",
+  "tag": "New repo",
+  "url": "https://github.com/AliSharjeell/BUADive",
+  "title": "New repo: AliSharjeell/BUADive (869 stars)",
+  "summary": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task"
  },
  {
   "date": "2026-12-24",
@@ -75,6 +89,20 @@
   "url": "https://github.com/oy-ai/konyok",
   "title": "New repo: oy-ai/konyok (620 stars)",
   "summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP."
+ },
+ {
+  "date": "2026-12-22",
+  "tag": "New repo",
+  "url": "https://github.com/CyberTofue/Superintelligence-1",
+  "title": "New repo: CyberTofue/Superintelligence-1 (401 stars)",
+  "summary": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
+ },
+ {
+  "date": "2026-12-22",
+  "tag": "New repo",
+  "url": "https://github.com/OnlyTerp/TerpPilot",
+  "title": "New repo: OnlyTerp/TerpPilot (680 stars)",
+  "summary": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you."
  },
  {
   "date": "2026-12-21",
@@ -152,6 +180,13 @@
   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
   "title": "Trending on Hugging Face: LoyalAI/loyal-6gb",
   "summary": "Task: text-generation. 518 likes, 219511 downloads."
+ },
+ {
+  "date": "2026-12-19",
+  "tag": "New repo",
+  "url": "https://github.com/Sudhendra/pretrain-index",
+  "title": "New repo: Sudhendra/pretrain-index (1839 stars)",
+  "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
  },
  {
   "date": "2026-12-18",
@@ -2063,40 +2098,5 @@
   "url": "https://github.com/Dodaios/ste80-humanizer",
   "title": "New repo: Dodaios/ste80-humanizer (362 stars)",
   "summary": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared."
- },
- {
-  "date": "2026-11-09",
-  "tag": "New repo",
-  "url": "https://github.com/agentes-chat/agentes-chat",
-  "title": "New repo: agentes-chat/agentes-chat (907 stars)",
-  "summary": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory..."
- },
- {
-  "date": "2026-11-08",
-  "tag": "Trending",
-  "url": "https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
-  "title": "Trending on Hugging Face: xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
-  "summary": "Task: text-generation. 711 likes, 7088 downloads."
- },
- {
-  "date": "2026-11-07",
-  "tag": "Trending",
-  "url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-  "title": "Trending on Hugging Face: DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-  "summary": "Task: image-text-to-text. 2625 likes, 1545313 downloads."
- },
- {
-  "date": "2026-11-07",
-  "tag": "New repo",
-  "url": "https://github.com/kilolonion/agent-vscreen",
-  "title": "New repo: kilolonion/agent-vscreen (151 stars)",
-  "summary": "A background virtual screen for any Android AI agent: it operates apps on an invisible display while you keep using your phone. CLI / MCP / HTTP, Shizuku, no root. 给任何手机 agent 用的后台副屏。"
- },
- {
-  "date": "2026-11-06",
-  "tag": "Trending",
-  "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview",
-  "title": "Trending on Hugging Face: ricursiveAI/Ripple-65B-Preview",
-  "summary": "Task: n/a. 305 likes, 2013 downloads."
  }
 ]
