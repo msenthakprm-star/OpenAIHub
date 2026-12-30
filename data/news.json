@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-30",
+  "tag": "Trending",
+  "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+  "title": "Trending on Hugging Face: openbmb/MiniCPM-o-5_5",
+  "summary": "Task: any-to-any. 586 likes, 43 downloads."
+ },
+ {
+  "date": "2026-12-30",
+  "tag": "Trending",
+  "url": "https://huggingface.co/sand-ai/MAGI-2",
+  "title": "Trending on Hugging Face: sand-ai/MAGI-2",
+  "summary": "Task: text-to-video. 568 likes, 80 downloads."
+ },
+ {
   "date": "2026-12-29",
   "tag": "Trending",
   "url": "https://huggingface.co/neuphonic/neutts-mini-1",
@@ -42,6 +56,20 @@
   "summary": "Task: text-generation. 472 likes, 8989 downloads."
  },
  {
+  "date": "2026-12-26",
+  "tag": "New repo",
+  "url": "https://github.com/alesha-pro/Tundra",
+  "title": "New repo: alesha-pro/Tundra (435 stars)",
+  "summary": "Ampere-first LLM inference engine."
+ },
+ {
+  "date": "2026-12-26",
+  "tag": "New repo",
+  "url": "https://github.com/paipiange2/easygame",
+  "title": "New repo: paipiange2/easygame (516 stars)",
+  "summary": "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms"
+ },
+ {
   "date": "2026-12-25",
   "tag": "New repo",
   "url": "https://github.com/AliSharjeell/BUADive",
@@ -49,11 +77,25 @@
   "summary": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task"
  },
  {
+  "date": "2026-12-25",
+  "tag": "New repo",
+  "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+  "title": "New repo: wellmade-play/deepseek-jailbreak-proxy (458 stars)",
+  "summary": "Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support."
+ },
+ {
   "date": "2026-12-24",
   "tag": "Trending",
   "url": "https://huggingface.co/zai-org/GLM-5.4",
   "title": "Trending on Hugging Face: zai-org/GLM-5.4",
   "summary": "Task: text-generation. 709 likes, 4275 downloads."
+ },
+ {
+  "date": "2026-12-24",
+  "tag": "New repo",
+  "url": "https://github.com/lukaizj/prompt-gallery",
+  "title": "New repo: lukaizj/prompt-gallery (544 stars)",
+  "summary": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI 图像提示词在线画廊"
  },
  {
   "date": "2026-12-23",
@@ -103,6 +145,13 @@
   "url": "https://github.com/OnlyTerp/TerpPilot",
   "title": "New repo: OnlyTerp/TerpPilot (680 stars)",
   "summary": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you."
+ },
+ {
+  "date": "2026-12-22",
+  "tag": "New repo",
+  "url": "https://github.com/nyosegawa/muse-talk",
+  "title": "New repo: nyosegawa/muse-talk (474 stars)",
+  "summary": "Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中文, 한국어, Español)"
  },
  {
   "date": "2026-12-21",
@@ -271,6 +320,13 @@
   "url": "https://github.com/ftooling/fcode",
   "title": "New repo: ftooling/fcode (354 stars)",
   "summary": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm"
+ },
+ {
+  "date": "2026-12-17",
+  "tag": "New repo",
+  "url": "https://github.com/AryaBandhu/jiwa",
+  "title": "New repo: AryaBandhu/jiwa (535 stars)",
+  "summary": "Just say “Hey Jiwa.” An open-source ChatGPT Skydive alternative for Windows and Mac. Open apps, click buttons and arrange windows by voice in Hindi, English or Hinglish."
  },
  {
   "date": "2026-12-16",
@@ -2042,61 +2098,5 @@
   "url": "https://github.com/earayu/Mingle",
   "title": "New repo: earayu/Mingle (159 stars)",
   "summary": "Bring your agent companion into the chat apps you already use. Runs on your machine, no server."
- },
- {
-  "date": "2026-11-10",
-  "tag": "Trending",
-  "url": "https://huggingface.co/webAI-Official/TwIL-8B",
-  "title": "Trending on Hugging Face: webAI-Official/TwIL-8B",
-  "summary": "Task: text-generation. 272 likes, 43175 downloads."
- },
- {
-  "date": "2026-11-10",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/hub-gcp-marketplace",
-  "title": "Pay for Hugging Face Hub with your Google Cloud Account",
-  "summary": ""
- },
- {
-  "date": "2026-11-10",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/decision",
-  "title": "Decision Models in Hugging Face",
-  "summary": ""
- },
- {
-  "date": "2026-11-10",
-  "tag": "New repo",
-  "url": "https://github.com/XinaTian/MROffice",
-  "title": "New repo: XinaTian/MROffice (2730 stars)",
-  "summary": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files..."
- },
- {
-  "date": "2026-11-09",
-  "tag": "Trending",
-  "url": "https://huggingface.co/NousResearch/Arete-27B",
-  "title": "Trending on Hugging Face: NousResearch/Arete-27B",
-  "summary": "Task: text-generation. 337 likes, 2407 downloads."
- },
- {
-  "date": "2026-11-09",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan",
-  "title": "Nemotron-Personas-Finance-Japan: A Synthetic Dataset Capturing Japan's Demographics and Financial Context",
-  "summary": ""
- },
- {
-  "date": "2026-11-09",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-  "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
-  "summary": ""
- },
- {
-  "date": "2026-11-09",
-  "tag": "New repo",
-  "url": "https://github.com/Dodaios/ste80-humanizer",
-  "title": "New repo: Dodaios/ste80-humanizer (362 stars)",
-  "summary": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared."
  }
 ]
