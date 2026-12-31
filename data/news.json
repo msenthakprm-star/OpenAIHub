@@ -49,6 +49,13 @@
   "summary": "Task: image-text-to-text. 431 likes, 4769 downloads."
  },
  {
+  "date": "2026-12-27",
+  "tag": "New repo",
+  "url": "https://github.com/fuzionix/muse-os",
+  "title": "New repo: fuzionix/muse-os (450 stars)",
+  "summary": "A desktop-style Muse Space with files, terminal, editor, previews, and live system status."
+ },
+ {
   "date": "2026-12-26",
   "tag": "Trending",
   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
@@ -84,6 +91,13 @@
   "summary": "Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support."
  },
  {
+  "date": "2026-12-25",
+  "tag": "New repo",
+  "url": "https://github.com/lusor-ai/phone-cli",
+  "title": "New repo: lusor-ai/phone-cli (447 stars)",
+  "summary": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP."
+ },
+ {
   "date": "2026-12-24",
   "tag": "Trending",
   "url": "https://huggingface.co/zai-org/GLM-5.4",
@@ -110,6 +124,20 @@
   "url": "https://github.com/sherwinvishesh/bungee",
   "title": "New repo: sherwinvishesh/bungee (607 stars)",
   "summary": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back."
+ },
+ {
+  "date": "2026-12-23",
+  "tag": "New repo",
+  "url": "https://github.com/zeeekh35k/deepseek-pojia",
+  "title": "New repo: zeeekh35k/deepseek-pojia (969 stars)",
+  "summary": "deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。"
+ },
+ {
+  "date": "2026-12-23",
+  "tag": "New repo",
+  "url": "https://github.com/hawerjamon/gpt-pojia",
+  "title": "New repo: hawerjamon/gpt-pojia (583 stars)",
+  "summary": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。"
  },
  {
   "date": "2026-12-22",
@@ -264,6 +292,13 @@
   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
   "summary": ""
+ },
+ {
+  "date": "2026-12-18",
+  "tag": "New repo",
+  "url": "https://github.com/yyexee/dsh-go",
+  "title": "New repo: yyexee/dsh-go (559 stars)",
+  "summary": "dsh go：dsh-go: DeepSeek Harness in your pocket — run DSH right on your phone, or remotely control the DSH session on your computer; DSH plugin + TUI adapter.。 相关：dsh go, DeepSeek Harness mobile, dsh-go CLI。"
  },
  {
   "date": "2026-12-17",
@@ -2063,40 +2098,5 @@
   "url": "https://huggingface.co/blog/qvac/botpsy",
   "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
   "summary": ""
- },
- {
-  "date": "2026-11-11",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/token-pooling",
-  "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-  "summary": ""
- },
- {
-  "date": "2026-11-11",
-  "tag": "New repo",
-  "url": "https://github.com/fendouai/ViralForge",
-  "title": "New repo: fendouai/ViralForge (195 stars)",
-  "summary": "Agent-native viral video studio: one-click replicate viral short videos, deconstruct video hooks and scripts into a Viral DNA report, and ship 10 costed variants. Skill + MCP + CLI. Apache-2.0."
- },
- {
-  "date": "2026-11-11",
-  "tag": "New repo",
-  "url": "https://github.com/ysunyang4/webagent",
-  "title": "New repo: ysunyang4/webagent (143 stars)",
-  "summary": "Nexus 的浏览器插件：让 DeepSeek、Gemini、ChatGPT、Kimi 等网页版 AI 通过 MCP 调用本地工具，需配合 Nexus 使用"
- },
- {
-  "date": "2026-11-11",
-  "tag": "New repo",
-  "url": "https://github.com/molly554/whiteboard-ai-tutor",
-  "title": "New repo: molly554/whiteboard-ai-tutor (505 stars)",
-  "summary": "Open-source whiteboard AI tutor with animated lessons and interactive playback. Compare Claude, Gemini & DeepSeek across 288 generation runs and 64 blind-reviewed boards."
- },
- {
-  "date": "2026-11-11",
-  "tag": "New repo",
-  "url": "https://github.com/earayu/Mingle",
-  "title": "New repo: earayu/Mingle (159 stars)",
-  "summary": "Bring your agent companion into the chat apps you already use. Runs on your machine, no server."
  }
 ]

@@ -1,5 +1,45 @@
 [
  {
+  "name": "deepseek-pojia",
+  "url": "zeeekh35k/deepseek-pojia",
+  "license": "MIT",
+  "desc": "deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。",
+  "usage": "git clone https://github.com/zeeekh35k/deepseek-pojia.git\n# see the README for setup",
+  "found": "2026-12-31"
+ },
+ {
+  "name": "gpt-pojia",
+  "url": "hawerjamon/gpt-pojia",
+  "license": "MIT",
+  "desc": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
+  "usage": "git clone https://github.com/hawerjamon/gpt-pojia.git\n# see the README for setup",
+  "found": "2026-12-31"
+ },
+ {
+  "name": "dsh-go",
+  "url": "yyexee/dsh-go",
+  "license": "AGPL-3.0",
+  "desc": "dsh go：dsh-go: DeepSeek Harness in your pocket — run DSH right on your phone, or remotely control the DSH session on your computer; DSH plugin + TUI adapter.。 相关：dsh go, DeepSeek Harness mobile, dsh-go CLI。",
+  "usage": "git clone https://github.com/yyexee/dsh-go.git\n# see the README for setup",
+  "found": "2026-12-31"
+ },
+ {
+  "name": "muse-os",
+  "url": "fuzionix/muse-os",
+  "license": "MIT",
+  "desc": "A desktop-style Muse Space with files, terminal, editor, previews, and live system status.",
+  "usage": "git clone https://github.com/fuzionix/muse-os.git\n# see the README for setup",
+  "found": "2026-12-31"
+ },
+ {
+  "name": "phone-cli",
+  "url": "lusor-ai/phone-cli",
+  "license": "MIT",
+  "desc": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
+  "usage": "git clone https://github.com/lusor-ai/phone-cli.git\n# see the README for setup",
+  "found": "2026-12-31"
+ },
+ {
   "name": "deepseek-jailbreak-proxy",
   "url": "wellmade-play/deepseek-jailbreak-proxy",
   "license": "MIT",
@@ -278,45 +318,5 @@
   "desc": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
   "usage": "git clone https://github.com/DanielOu1208/stardive.git\n# see the README for setup",
   "found": "2026-12-19"
- },
- {
-  "name": "claude-watch-video",
-  "url": "clipy-recorder/claude-watch-video",
-  "license": "Apache-2.0",
-  "desc": "Let Claude watch videos: /watch a YouTube video, a Loom link or an MP4 in Claude Code (or Codex, Cursor) and get answers with timestamps. No account. Powered by Clipy.",
-  "usage": "git clone https://github.com/clipy-recorder/claude-watch-video.git\n# see the README for setup",
-  "found": "2026-12-18"
- },
- {
-  "name": "tensorfold-iphone",
-  "url": "ThinkOffApp/tensorfold-iphone",
-  "license": "AGPL-3.0",
-  "desc": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
-  "usage": "git clone https://github.com/ThinkOffApp/tensorfold-iphone.git\n# see the README for setup",
-  "found": "2026-12-18"
- },
- {
-  "name": "multimodels-nodejs-script",
-  "url": "MultipleAIModels/multimodels-nodejs-script",
-  "license": "MIT",
-  "desc": "AblitModels is a unified AI API platform providing access to multiple AI models, including uncensored and abliterated LLMs. Built for developers, it simplifies model integration through a single API for AI applications, agents,...",
-  "usage": "git clone https://github.com/MultipleAIModels/multimodels-nodejs-script.git\n# see the README for setup",
-  "found": "2026-12-18"
- },
- {
-  "name": "multimodels-python-script",
-  "url": "MultipleAIModels/multimodels-python-script",
-  "license": "MIT",
-  "desc": "AblitModels is a unified AI API platform that gives developers access to multiple AI models through one API.",
-  "usage": "git clone https://github.com/MultipleAIModels/multimodels-python-script.git\n# see the README for setup",
-  "found": "2026-12-18"
- },
- {
-  "name": "mirabase",
-  "url": "mirabase/mirabase",
-  "license": "Apache-2.0",
-  "desc": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
-  "usage": "git clone https://github.com/mirabase/mirabase.git\n# see the README for setup",
-  "found": "2026-12-17"
  }
 ]
