@@ -1,5 +1,21 @@
 [
  {
+  "name": "kashijie-xianyu-tool",
+  "url": "ksjhk/kashijie-xianyu-tool",
+  "license": "MIT",
+  "desc": "闲鱼虚拟会员 AI 自动化运营工具，支持 AI 选品、批量上架、自动发货和买家咨询回复。",
+  "usage": "git clone https://github.com/ksjhk/kashijie-xianyu-tool.git\n# see the README for setup",
+  "found": "2027-01-01"
+ },
+ {
+  "name": "blood-phone",
+  "url": "lusor-ai/blood-phone",
+  "license": "MIT",
+  "desc": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
+  "usage": "git clone https://github.com/lusor-ai/blood-phone.git\n# see the README for setup",
+  "found": "2027-01-01"
+ },
+ {
   "name": "deepseek-pojia",
   "url": "zeeekh35k/deepseek-pojia",
   "license": "MIT",
@@ -302,21 +318,5 @@
   "desc": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
   "usage": "git clone https://github.com/superstresser/claude-jailbreak.git\n# see the README for setup",
   "found": "2026-12-20"
- },
- {
-  "name": "divemakeup",
-  "url": "web-casa/divemakeup",
-  "license": "Apache-2.0",
-  "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-  "usage": "git clone https://github.com/web-casa/divemakeup.git\n# see the README for setup",
-  "found": "2026-12-20"
- },
- {
-  "name": "stardive",
-  "url": "DanielOu1208/stardive",
-  "license": "Apache-2.0",
-  "desc": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
-  "usage": "git clone https://github.com/DanielOu1208/stardive.git\n# see the README for setup",
-  "found": "2026-12-19"
  }
 ]

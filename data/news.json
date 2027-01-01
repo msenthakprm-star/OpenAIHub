@@ -14,6 +14,13 @@
   "summary": "Task: text-to-video. 568 likes, 80 downloads."
  },
  {
+  "date": "2026-12-30",
+  "tag": "Blog",
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "summary": ""
+ },
+ {
   "date": "2026-12-29",
   "tag": "Trending",
   "url": "https://huggingface.co/neuphonic/neutts-mini-1",
@@ -77,6 +84,13 @@
   "summary": "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms"
  },
  {
+  "date": "2026-12-26",
+  "tag": "New repo",
+  "url": "https://github.com/lusor-ai/blood-phone",
+  "title": "New repo: lusor-ai/blood-phone (483 stars)",
+  "summary": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli."
+ },
+ {
   "date": "2026-12-25",
   "tag": "New repo",
   "url": "https://github.com/AliSharjeell/BUADive",
@@ -138,6 +152,13 @@
   "url": "https://github.com/hawerjamon/gpt-pojia",
   "title": "New repo: hawerjamon/gpt-pojia (583 stars)",
   "summary": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。"
+ },
+ {
+  "date": "2026-12-23",
+  "tag": "New repo",
+  "url": "https://github.com/ksjhk/kashijie-xianyu-tool",
+  "title": "New repo: ksjhk/kashijie-xianyu-tool (499 stars)",
+  "summary": "闲鱼虚拟会员 AI 自动化运营工具，支持 AI 选品、批量上架、自动发货和买家咨询回复。"
  },
  {
   "date": "2026-12-22",
@@ -2077,26 +2098,5 @@
   "url": "https://github.com/hitkeeen/blender-ai-mcp-addon",
   "title": "New repo: hitkeeen/blender-ai-mcp-addon (2020 stars)",
   "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
- },
- {
-  "date": "2026-11-12",
-  "tag": "New repo",
-  "url": "https://github.com/jackson-cmd/risk-aware-trading-agents",
-  "title": "New repo: jackson-cmd/risk-aware-trading-agents (477 stars)",
-  "summary": "AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2020/2022/2026 markets (prices, VIX, news), a look-ahead check on every..."
- },
- {
-  "date": "2026-11-11",
-  "tag": "Trending",
-  "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
-  "title": "Trending on Hugging Face: MiniMaxAI/MiniMax-H3-Image",
-  "summary": "Task: text-to-image. 617 likes, 142989 downloads."
- },
- {
-  "date": "2026-11-11",
-  "tag": "Blog",
-  "url": "https://huggingface.co/blog/qvac/botpsy",
-  "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-  "summary": ""
  }
 ]
